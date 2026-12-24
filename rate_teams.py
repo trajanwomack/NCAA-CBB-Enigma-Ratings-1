@@ -52,7 +52,10 @@ def read_games(path, team_indices, cutoff):
     return games
 
 
-def fit(games, team_count, cutoff, half_life_days=45.0, *, possession_weighting=True):
+def fit(
+    games, team_count, cutoff, half_life_days=45.0, *, possession_weighting=True,
+    ridge_games=PSEUDO_GAMES, fixed_home_advantage=None, huber_delta=None,
+):
     if not games:
         raise ValueError("No eligible games through the requested cutoff")
 
@@ -74,29 +77,60 @@ def fit(games, team_count, cutoff, half_life_days=45.0, *, possession_weighting=
         ):
             rows.extend([len(rates)] * 4)
             columns.extend([0, 1 + offense, 1 + team_count + defense, home_column])
-            values.extend([1.0, 1.0, 1.0, site])
-            rates.append(100.0 * points / game.possessions)
+            values.extend([1.0, 1.0, 1.0, site if fixed_home_advantage is None else 0.0])
+            adjustment = 0.0 if fixed_home_advantage is None else site * fixed_home_advantage
+            rates.append(100.0 * points / game.possessions - adjustment)
             weights.append(weight)
 
     design = coo_matrix(
         (values, (rows, columns)), shape=(len(rates), home_column + 1)
     ).tocsr()
-    scales = np.sqrt(weights)
-    # Shrink team effects toward average. Leave the average and venue unpenalized.
-    penalties = diags([0.0] + [np.sqrt(PSEUDO_GAMES)] * (2 * team_count) + [0.0])
-    design = vstack([design.multiply(scales[:, None]), csr_matrix(penalties)], format="csr")
-    targets = np.concatenate((np.asarray(rates) * scales, np.zeros(home_column + 1)))
-    solution = lsqr(design, targets, atol=1e-11, btol=1e-11)
-    if solution[1] not in (0, 1, 2):
-        raise RuntimeError(f"Rating fit did not converge (LSQR status {solution[1]})")
+    coefficients = solve_coefficients(design, rates, weights, team_count, ridge_games, huber_delta)
+    average = coefficients[0]
+    offense_effects = coefficients[1:team_count + 1]
+    defense_effects = coefficients[team_count + 1:home_column]
+    if ridge_games == 0:
+        # Center the unpenalized effects separately and leave unobserved teams at average.
+        active = np.unique([index for game in games for index in (game.home, game.away)])
+        offense_center = offense_effects[active].mean()
+        defense_center = defense_effects[active].mean()
+        average += offense_center + defense_center
+        offense_effects[active] -= offense_center
+        defense_effects[active] -= defense_center
 
-    coefficients = solution[0]
     return Ratings(
-        average=coefficients[0],
-        offense=coefficients[0] + coefficients[1:team_count + 1],
-        defense=coefficients[0] + coefficients[team_count + 1:home_column],
-        home_advantage=coefficients[home_column],
+        average=average,
+        offense=average + offense_effects,
+        defense=average + defense_effects,
+        home_advantage=coefficients[home_column] if fixed_home_advantage is None else fixed_home_advantage,
     )
+
+
+def solve_coefficients(design, rates, weights, team_count, ridge_games, huber_delta):
+    rates = np.asarray(rates)
+    weights = np.asarray(weights)
+    # Huber reweights game residuals while keeping the ridge penalty quadratic.
+    penalty = [0.0] + [np.sqrt(ridge_games)] * (2 * team_count) + [0.0]
+    penalty_rows = csr_matrix(diags(penalty))
+    penalty_targets = np.zeros(design.shape[1])
+    effective_weights = weights
+    previous = None
+    for _ in range(150):
+        scales = np.sqrt(effective_weights)
+        weighted_design = vstack([design.multiply(scales[:, None]), penalty_rows], format="csr")
+        targets = np.concatenate((rates * scales, penalty_targets))
+        solution = lsqr(weighted_design, targets, atol=1e-11, btol=1e-11)
+        if solution[1] not in (0, 1, 2):
+            raise RuntimeError(f"Rating fit did not converge (LSQR status {solution[1]})")
+        if huber_delta is None:
+            return solution[0]
+        fitted = design @ solution[0]
+        if previous is not None and np.max(np.abs(fitted - previous)) < 1e-6:
+            return solution[0]
+        previous = fitted
+        residuals = np.abs(rates - fitted)
+        effective_weights = weights * (huber_delta / np.maximum(huber_delta, residuals))
+    raise RuntimeError("Huber rating fit did not converge")
 
 
 def write_ratings(path, teams, games, ratings, cutoff):

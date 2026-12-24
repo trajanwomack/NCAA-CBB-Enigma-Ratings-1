@@ -74,6 +74,26 @@ In the December daily backtest, the correction raised margin MAE from **10.24 to
 
 Run `python rank_sagarin.py` to reproduce the [corrected rankings](results/team_ratings_sagarin_adjusted.csv). Pass `--tracker PATH` to include the public forecasts for the matched games.
 
+## Team-rating sensitivity tests
+
+The 36 combinations cross three venue treatments (fit a home effect, fix it at zero, or fix it at +5 points per 100 possessions), four ridge strengths (0, 1, 3, or 8 game equivalents), and three losses (squared error or Huber with a cutoff of 15 or 25 points per 100 possessions). Huber limits each team's scoring-rate residual while keeping the ridge penalty quadratic. Every fit uses possession weights and no recency weighting.
+
+For each test day, the model sees only earlier games. The primary score is net margin MAE per 100 possessions using realized possessions to measure the outcome. Every setup gets the same +5 venue term on non-neutral games at scoring time. This keeps changes to the rating fit distinct from changes to a forecast's venue term. Neutral-court MAE uses no venue term.
+
+Model selection uses November 16–30. December 1–23 is a later check. This is one season, and the baseline's December performance had already been examined earlier in the project. The next independent check is a different season or games after Christmas.
+
+| Setup | Nov. 16–30 (662 games) | Dec. 1–23 (931 games) | December neutral (92 games) |
+| --- | ---: | ---: | ---: |
+| Existing fit (estimated home court, ridge 3, squared) | 15.94 | 15.05 | 13.61 |
+| Fit without home court, ridge 3, squared | 15.09 | 14.36 | 13.55 |
+| Estimated home court, ridge 1, squared | 15.74 | 14.37 | 13.84 |
+| Estimated home court, ridge 3, Huber 25 | 15.94 | 15.12 | 13.61 |
+| November-selected fit (no home term, ridge 3, Huber 25) | **15.08** | **14.41** | **13.48** |
+
+The selected combination improved over the existing fit by 0.64 points per 100 possessions in December. Removing the home term alone produced a slightly lower December error than the selected combination on the full slate. The neutral-site advantage for the selected combination was 0.14 points per 100 across 92 games. All models used the same evaluation venue term, so the findings concern how venue is handled **when fitting team ratings**. A zero venue coefficient in that fit says nothing by itself about the actual magnitude of home advantage.
+
+Run `python evaluate_rating_variants.py` to reproduce the [comparison of all combinations](results/rating_variant_comparison.csv) and the [Christmas rankings for the November-selected setup](results/team_ratings_selected_variant.csv).
+
 ## Reproduce
 
 ```bash
