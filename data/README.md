@@ -27,3 +27,13 @@ for year in 2023 2024 2025 2026; do
 done
 python evaluate_historical_ratings.py
 ```
+
+## Preseason roster inputs
+
+The 2026–27 preseason evidence cutoff is October 31, 2026. The [Illinois pilot](illinois_preseason_roster_pilot_2026-27.csv) verifies known players against dated October exhibition reports from Illinois Athletics. It has 15 verified names and 14 ESPN athlete IDs. Lucas Morillo appears in the preseason evidence and has no matched ID in the December roster archive. His prior statistics are left blank.
+
+The [national candidate table](roster_candidates_2026-27.csv) includes the Illinois evidence and the 5,615 players listed for the 365 modeled teams in ESPN's December 23 roster archive. Rows labeled `post_cutoff_archive_only` require dated preseason evidence before entering a frozen prior or its backtest. The December roster is used as an ESPN ID crosswalk for the Illinois evidence. The official exhibition reports establish membership for those players.
+
+Prior games and minutes are positive-minute appearances recorded in the 2025–26 SportsDataverse ESPN player box-score archive and linked by ESPN athlete ID. `different_team` means prior minutes appear only for another team. `no_prior_minutes` means no positive-minute record in that archive and can include players beyond freshmen. The tables record observed prior minutes and have no estimated preseason rotation minutes or player value scores.
+
+To reproduce, place [rosters_2027.csv](https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_rosters/rosters_2027.csv) and [player_box_2026.csv](https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2026.csv) in `data/source/`. Save the three official box scores listed in `EXHIBITIONS` in [build_roster_inputs.py](../build_roster_inputs.py) as `illinois_YYYY-MM-DD_exhibition.html`, and the October 17 recap as `illinois_2026-10-17_exhibition_recap.html`. Run `python build_roster_inputs.py` from the repository root.
