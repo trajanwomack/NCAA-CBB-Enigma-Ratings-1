@@ -52,7 +52,7 @@ def read_games(path, team_indices, cutoff):
     return games
 
 
-def fit(games, team_count, cutoff, half_life_days=45.0):
+def fit(games, team_count, cutoff, half_life_days=45.0, *, possession_weighting=True):
     if not games:
         raise ValueError("No eligible games through the requested cutoff")
 
@@ -62,10 +62,10 @@ def fit(games, team_count, cutoff, half_life_days=45.0):
     mean_possessions = np.mean([game.possessions for game in games])
     home_column = 2 * team_count + 1
     for game in games:
-        age_days = (cutoff - game.day).days
-        weight = 1.0
+        weight = game.possessions / mean_possessions if possession_weighting else 1.0
         if half_life_days is not None:
-            weight = game.possessions / mean_possessions * 2 ** (-age_days / half_life_days)
+            age_days = (cutoff - game.day).days
+            weight *= 2 ** (-age_days / half_life_days)
         venue = 0.0 if game.neutral else 0.5
 
         for offense, defense, points, site in (
@@ -138,8 +138,10 @@ def main():
     parser.add_argument("--games", type=Path, default=ROOT / "data/games_through_2026-12-23.csv")
     parser.add_argument("--teams", type=Path, default=ROOT / "data/teams_2026-27.csv")
     parser.add_argument("--through", type=date.fromisoformat, default=DEFAULT_CUTOFF)
-    parser.add_argument("--half-life-days", type=float, default=45.0)
-    parser.add_argument("--output", type=Path, default=ROOT / "results/team_ratings.csv")
+    recency = parser.add_mutually_exclusive_group()
+    recency.add_argument("--half-life-days", type=float, default=45.0)
+    recency.add_argument("--no-recency", action="store_true", help="Give every date the same weight")
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--evaluate-after", type=date.fromisoformat)
     args = parser.parse_args()
     if not np.isfinite(args.half_life_days) or args.half_life_days <= 0:
@@ -149,7 +151,8 @@ def main():
         teams = list(csv.DictReader(handle))
     team_indices = {team["team_id"]: index for index, team in enumerate(teams)}
     games = read_games(args.games, team_indices, args.through)
-    ratings = fit(games, len(teams), args.through, args.half_life_days)
+    half_life = None if args.no_recency else args.half_life_days
+    ratings = fit(games, len(teams), args.through, half_life)
     if args.evaluate_after:
         train = [game for game in games if game.day <= args.evaluate_after]
         test = [game for game in games if game.day > args.evaluate_after]
@@ -157,14 +160,24 @@ def main():
             parser.error("--evaluate-after must leave games on both sides of the split")
         projected_possessions = np.mean([game.possessions for game in train])
         print(f"Holdout: {len(train)} training games, {len(test)} later games")
-        for label, half_life in (("Weighted", args.half_life_days), ("Equal weight", None)):
-            trained = fit(train, len(teams), args.evaluate_after, half_life)
+        comparisons = (
+            ("Possessions and recency", args.half_life_days, True),
+            ("Possessions only", None, True),
+            ("Equal game weights", None, False),
+        )
+        for label, comparison_half_life, possession_weighting in comparisons:
+            trained = fit(
+                train, len(teams), args.evaluate_after, comparison_half_life,
+                possession_weighting=possession_weighting,
+            )
             print(f"{label} margin MAE: {margin_mae(test, trained, projected_possessions):.2f} points")
 
-    write_ratings(args.output, teams, games, ratings, args.through)
+    filename = "team_ratings_no_recency.csv" if args.no_recency else "team_ratings.csv"
+    output = args.output or ROOT / "results" / filename
+    write_ratings(output, teams, games, ratings, args.through)
     print(f"Rated {len(teams)} teams using {len(games):,} games through {args.through}")
     print(f"Baseline: {ratings.average:.2f}, home-court margin: {ratings.home_advantage:+.2f} per 100")
-    print(f"Wrote {args.output}")
+    print(f"Wrote {output}")
 
 
 if __name__ == "__main__":
