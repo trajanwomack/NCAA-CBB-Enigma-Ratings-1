@@ -94,6 +94,38 @@ The selected combination improved over the existing fit by 0.64 points per 100 p
 
 Run `python evaluate_rating_variants.py` to reproduce the [comparison of all combinations](results/rating_variant_comparison.csv) and the [Christmas rankings for the November-selected setup](results/team_ratings_selected_variant.csv).
 
+## Historical validation of team ratings
+
+The historical replay uses the same 36 possession-weighted, no-recency fits on men's Division I games from the start of four seasons through Christmas. Each December 1–23 forecast of net efficiency is based on games completed before that game day. The main metric is absolute net margin error per 100 **realized** possessions with the same +5 home term at scoring time for every model. The replay also reports neutral games separately and repeats scoring with common home terms of 0 and 8.
+
+The pooled December scores from 2022–23 through 2024–25 choose a setup. December 2025–26 is a separate, season-level holdout. The previously examined 2026–27 season is excluded from both. The [input notes](data/README.md#historical-validation-inputs) list the archive downloads and reproduction command.
+
+The pooled development winner was **zero venue term during the rating fit, ridge 3, squared loss**. This is the same setup that produced the 9.95-point game-margin MAE in the separate 2026–27 test.
+
+| Season | Games | Existing fitted-venue ratings | Historical winner |
+| --- | ---: | ---: | ---: |
+| 2022–23 | 849 | 14.10 | 13.73 |
+| 2023–24 | 821 | 13.78 | 13.15 |
+| 2024–25 | 789 | 14.21 | 13.66 |
+| 2025–26 holdout | 804 | 14.42 | 13.87 |
+
+The winning fit improved pooled development error from **14.03 to 13.51** and held-out error from **14.42 to 13.87**, in points per 100 possessions. It also improved on the existing fit under both alternate common scoring venue terms. On the holdout's 68 neutral games, it had **13.97** MAE versus **13.89** for the existing fit.
+
+At the winning venue treatment, squared-loss ridge settings of **0, 1, 3, and 8** gave held-out MAEs of **14.51, 13.94, 13.87, and 14.65**. With ridge 3, Huber cutoffs of **15 and 25** gave **14.05 and 13.88**. Huber 25 was a near tie. The venue treatment drove most of the improvement relative to the existing fit.
+
+See the [full grid by season](results/rating_variants_historical.csv), including the neutral subset and venue sensitivity checks.
+
+Fitting venue jointly with ridge produced these November 30 home-court coefficients with squared loss. Units are points per 100 possessions.
+
+| Season | Ridge 0 | Ridge 1 | Ridge 3 | Ridge 8 |
+| --- | ---: | ---: | ---: | ---: |
+| 2022–23 | 6.81 | 9.28 | 11.42 | 13.24 |
+| 2023–24 | 5.77 | 8.92 | 11.55 | 13.71 |
+| 2024–25 | 3.67 | 7.58 | 10.95 | 13.82 |
+| 2025–26 | 3.74 | 7.57 | 11.05 | 14.11 |
+
+In these opening schedules, the top quarter by November rating played roughly 78–84% of its non-neutral games at home. The bottom quarter played roughly 24–31% at home. The association helps explain why shrinking team strengths with an unpenalized venue coefficient can move more of the observed margin into the fitted venue term.
+
 ## Reproduce
 
 ```bash

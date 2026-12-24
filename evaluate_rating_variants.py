@@ -36,16 +36,22 @@ class Setup:
 BASELINE = Setup(None, PSEUDO_GAMES, None)
 
 
-def scores(games, team_count, setups):
+def scores(
+    games, team_count, setups, *, selection_start=SELECTION_START,
+    holdout_start=HOLDOUT_START, alternate_home_margins=(),
+):
     by_day = {}
     for game in games:
         by_day.setdefault(game.day, []).append(game)
 
     training = []
     errors = {setup: {"selection": [], "holdout": [], "holdout_neutral": []} for setup in setups}
+    for setup_errors in errors.values():
+        for margin in alternate_home_margins:
+            setup_errors[f"holdout_site_{margin:g}"] = []
     for day, slate in sorted(by_day.items()):
-        if day >= SELECTION_START:
-            split = "holdout" if day >= HOLDOUT_START else "selection"
+        if day >= selection_start:
+            split = "holdout" if day >= holdout_start else "selection"
             home = np.array([game.home for game in slate])
             away = np.array([game.away for game in slate])
             neutral = np.array([game.neutral for game in slate])
@@ -55,10 +61,14 @@ def scores(games, team_count, setups):
             for setup in setups:
                 ratings = setup.train(training, team_count, day - timedelta(days=1))
                 net = ratings.offense - ratings.defense
-                misses = np.abs(observed - (net[home] - net[away] + common_venue))
+                neutral_residual = observed - (net[home] - net[away])
+                misses = np.abs(neutral_residual - common_venue)
                 errors[setup][split].extend(misses)
                 if split == "holdout":
                     errors[setup]["holdout_neutral"].extend(misses[neutral])
+                    for margin in alternate_home_margins:
+                        key = f"holdout_site_{margin:g}"
+                        errors[setup][key].extend(np.abs(neutral_residual - np.where(neutral, 0.0, margin)))
         training.extend(slate)
     return errors
 
