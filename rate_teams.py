@@ -1,0 +1,171 @@
+"""Fit opponent-adjusted Division I basketball ratings from team box scores."""
+
+import argparse
+import csv
+from dataclasses import dataclass
+from datetime import date
+from pathlib import Path
+
+import numpy as np
+from scipy.sparse import coo_matrix, csr_matrix, diags, vstack
+from scipy.sparse.linalg import lsqr
+
+ROOT = Path(__file__).resolve().parent
+DEFAULT_CUTOFF = date(2026, 12, 23)
+PSEUDO_GAMES = 3.0
+
+
+@dataclass(frozen=True)
+class Game:
+    day: date
+    home: int
+    away: int
+    home_points: int
+    away_points: int
+    possessions: float
+    neutral: bool
+
+
+@dataclass(frozen=True)
+class Ratings:
+    average: float
+    offense: np.ndarray
+    defense: np.ndarray
+    home_advantage: float
+
+
+def read_games(path, team_indices, cutoff):
+    with path.open(newline="", encoding="utf-8") as handle:
+        games = []
+        for row in csv.DictReader(handle):
+            day = date.fromisoformat(row["game_date_et"])
+            if day <= cutoff and row["box_score_status"] == "ok":
+                games.append(Game(
+                    day=day,
+                    home=team_indices[row["home_team_id"]],
+                    away=team_indices[row["away_team_id"]],
+                    home_points=int(row["home_points"]),
+                    away_points=int(row["away_points"]),
+                    possessions=float(row["estimated_possessions"]),
+                    neutral=row["neutral_site"] == "true",
+                ))
+    return games
+
+
+def fit(games, team_count, cutoff, half_life_days=45.0):
+    if not games:
+        raise ValueError("No eligible games through the requested cutoff")
+
+    # One observation per offense per game: intercept + offense + opposing
+    # defense's points allowed + half the home margin (with a signed venue).
+    rows, columns, values, rates, weights = [], [], [], [], []
+    mean_possessions = np.mean([game.possessions for game in games])
+    home_column = 2 * team_count + 1
+    for game in games:
+        age_days = (cutoff - game.day).days
+        weight = 1.0
+        if half_life_days is not None:
+            weight = game.possessions / mean_possessions * 2 ** (-age_days / half_life_days)
+        venue = 0.0 if game.neutral else 0.5
+
+        for offense, defense, points, site in (
+            (game.home, game.away, game.home_points, venue),
+            (game.away, game.home, game.away_points, -venue),
+        ):
+            rows.extend([len(rates)] * 4)
+            columns.extend([0, 1 + offense, 1 + team_count + defense, home_column])
+            values.extend([1.0, 1.0, 1.0, site])
+            rates.append(100.0 * points / game.possessions)
+            weights.append(weight)
+
+    design = coo_matrix(
+        (values, (rows, columns)), shape=(len(rates), home_column + 1)
+    ).tocsr()
+    scales = np.sqrt(weights)
+    # Shrink team effects toward average. Leave the average and venue unpenalized.
+    penalties = diags([0.0] + [np.sqrt(PSEUDO_GAMES)] * (2 * team_count) + [0.0])
+    design = vstack([design.multiply(scales[:, None]), csr_matrix(penalties)], format="csr")
+    targets = np.concatenate((np.asarray(rates) * scales, np.zeros(home_column + 1)))
+    solution = lsqr(design, targets, atol=1e-11, btol=1e-11)
+    if solution[1] not in (0, 1, 2):
+        raise RuntimeError(f"Rating fit did not converge (LSQR status {solution[1]})")
+
+    coefficients = solution[0]
+    return Ratings(
+        average=coefficients[0],
+        offense=coefficients[0] + coefficients[1:team_count + 1],
+        defense=coefficients[0] + coefficients[team_count + 1:home_column],
+        home_advantage=coefficients[home_column],
+    )
+
+
+def write_ratings(path, teams, games, ratings, cutoff):
+    counts = np.bincount(
+        [index for game in games for index in (game.home, game.away)], minlength=len(teams)
+    )
+    net = ratings.offense - ratings.defense
+    order = sorted(range(len(teams)), key=lambda index: (-net[index], teams[index]["team_id"]))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fields = ["rank", "team_id", "team", "games_used", "adj_offense", "adj_defense", "adj_net", "through"]
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        for rank, index in enumerate(order, start=1):
+            writer.writerow({
+                "rank": rank,
+                "team_id": teams[index]["team_id"],
+                "team": teams[index]["team"],
+                "games_used": counts[index],
+                "adj_offense": f"{ratings.offense[index]:.3f}",
+                "adj_defense": f"{ratings.defense[index]:.3f}",
+                "adj_net": f"{net[index]:.3f}",
+                "through": cutoff,
+            })
+
+
+def margin_mae(games, ratings, projected_possessions):
+    net = ratings.offense - ratings.defense
+    errors = []
+    for game in games:
+        home_edge = 0.0 if game.neutral else ratings.home_advantage
+        prediction = (net[game.home] - net[game.away] + home_edge) * projected_possessions / 100.0
+        errors.append(abs(game.home_points - game.away_points - prediction))
+    return float(np.mean(errors))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--games", type=Path, default=ROOT / "data/games_through_2026-12-23.csv")
+    parser.add_argument("--teams", type=Path, default=ROOT / "data/teams_2026-27.csv")
+    parser.add_argument("--through", type=date.fromisoformat, default=DEFAULT_CUTOFF)
+    parser.add_argument("--half-life-days", type=float, default=45.0)
+    parser.add_argument("--output", type=Path, default=ROOT / "results/team_ratings.csv")
+    parser.add_argument("--evaluate-after", type=date.fromisoformat)
+    args = parser.parse_args()
+    if not np.isfinite(args.half_life_days) or args.half_life_days <= 0:
+        parser.error("--half-life-days must be finite and positive")
+
+    with args.teams.open(newline="", encoding="utf-8") as handle:
+        teams = list(csv.DictReader(handle))
+    team_indices = {team["team_id"]: index for index, team in enumerate(teams)}
+    games = read_games(args.games, team_indices, args.through)
+    ratings = fit(games, len(teams), args.through, args.half_life_days)
+    if args.evaluate_after:
+        train = [game for game in games if game.day <= args.evaluate_after]
+        test = [game for game in games if game.day > args.evaluate_after]
+        if not train or not test:
+            parser.error("--evaluate-after must leave games on both sides of the split")
+        projected_possessions = np.mean([game.possessions for game in train])
+        print(f"Holdout: {len(train)} training games, {len(test)} later games")
+        for label, half_life in (("Weighted", args.half_life_days), ("Equal weight", None)):
+            trained = fit(train, len(teams), args.evaluate_after, half_life)
+            print(f"{label} margin MAE: {margin_mae(test, trained, projected_possessions):.2f} points")
+
+    write_ratings(args.output, teams, games, ratings, args.through)
+    print(f"Rated {len(teams)} teams using {len(games):,} games through {args.through}")
+    print(f"Baseline: {ratings.average:.2f}, home-court margin: {ratings.home_advantage:+.2f} per 100")
+    print(f"Wrote {args.output}")
+
+
+if __name__ == "__main__":
+    main()
