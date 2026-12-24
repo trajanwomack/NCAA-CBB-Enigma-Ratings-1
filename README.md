@@ -56,6 +56,24 @@ All MAEs are in game points. The 824-game comparison uses the games with all fou
 
 Run `python evaluate_daily.py` for the full slate. To reproduce the public comparison, download the [Prediction Tracker 2026–27 CSV](https://www.thepredictiontracker.com/ncaabb26.csv) and pass its path to `python evaluate_daily.py --tracker PATH`.
 
+## Sprint 2: Sagarin-style margin correction
+
+This experimental ranking adds a team margin correction to the no-recency efficiency model. Starting on the second game day, generate a baseline forecast using only prior dates. Fit **actual margin minus predicted margin** as the home team's correction minus the away team's correction. Every residual has equal weight regardless of date or pace. The ridge penalty is three game equivalents per team. Opening day's two games inform the efficiency model and lack in-season pregame forecasts for the correction.
+
+The Christmas fit includes **2,229 games** in the efficiency model and **2,227 pregame residuals** in the correction. The published correction is in game points. The overall ranking converts it to points per 100 possessions at the snapshot's **69.57-possession reference pace** and adds it to the baseline net rating.
+
+| Rank | Team | Corrected net per 100 |
+| ---: | --- | ---: |
+| 1 | Illinois | +60.80 |
+| 2 | Houston | +40.85 |
+| 3 | Vanderbilt | +40.14 |
+| 4 | Texas | +39.79 |
+| 5 | Arizona | +39.77 |
+
+In the December daily backtest, the correction raised margin MAE from **10.24 to 10.69 points** across 931 games. On the common 824-game benchmark slate, it raised MAE from **10.38 to 10.74**. The uncorrected efficiency ranking remains the better-performing model on this split. Large positive corrections are possible when the team repeatedly beat early-season projections as the baseline was still learning its strength.
+
+Run `python rank_sagarin.py` to reproduce the [corrected rankings](results/team_ratings_sagarin_adjusted.csv). Pass `--tracker PATH` to include the public forecasts for the matched games.
+
 ## Reproduce
 
 ```bash
