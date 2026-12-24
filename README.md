@@ -38,6 +38,24 @@ The weighted fit estimated a scoring baseline of **107.06** and a home-court mar
 
 A time-ordered check fit all three weighting options on 1,298 games through November 30 and evaluated scores on 931 games from December 1–23. All three used the same ridge penalty and converted efficiency margins to game margins with one pace estimate derived from the training games, 70.0 possessions rounded to one decimal. Margin MAE was **10.91** points with possession and recency weighting, **10.71** with possession weighting alone, and **10.73** with equal game weights. The holdout covers December games before the Christmas break.
 
+## Day-by-day December backtest
+
+For each game day from December 1 through 23, fit on eligible games completed through the prior date. Convert the rating difference and estimated venue effect to a margin using the mean possessions of the training games available that day. The frozen baseline uses both ratings and estimated pace through November 30 throughout December.
+
+| Forecast | MAE, all 931 games | MAE, 824 matched games |
+| --- | ---: | ---: |
+| Frozen, no recency | 10.71 | 10.88 |
+| Daily, no recency | **10.24** | **10.38** |
+| Daily, 45-day recency | 10.46 | 10.62 |
+| Market spread | | 9.26 |
+| TeamRankings | | 9.37 |
+| ESPN BPI | | 9.47 |
+| Massey | | 9.66 |
+
+All MAEs are in game points. The 824-game comparison uses the games with all four archived public forecasts. Games are matched by date and both final scores, with repeated matches confirming the team-name aliases. External forecasts and final scores are used for matching and evaluation only. The December test estimates performance of the rating method through Christmas. The final December 23 snapshot can be evaluated on subsequent games.
+
+Run `python evaluate_daily.py` for the full slate. To reproduce the public comparison, download the [Prediction Tracker 2026–27 CSV](https://www.thepredictiontracker.com/ncaabb26.csv) and pass its path to `python evaluate_daily.py --tracker PATH`.
+
 ## Reproduce
 
 ```bash
