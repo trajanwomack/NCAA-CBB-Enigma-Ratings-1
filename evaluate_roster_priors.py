@@ -17,10 +17,14 @@ from evaluate_rating_variants import COMMON_HOME_MARGIN
 from rate_teams import DEFAULT_CUTOFF, ROOT, fit, read_games, solve_coefficients, write_ratings
 
 PLAYER_RIDGE = 0.25
+PLAYER_BOX_FIELDS = (
+    "points", "field_goals_attempted", "free_throws_attempted", "offensive_rebounds",
+    "defensive_rebounds", "assists", "turnovers", "steals", "blocks",
+)
 YEARS = (2026, 2027)
 
 
-def prior_player_boxes(year, boxes):
+def prior_player_boxes(year, boxes, *, box_statistics=None):
     matchups = {box["game_id"]: (box["home_team_id"], box["away_team_id"]) for box in boxes}
     rotations = defaultdict(Counter)
     names = {}
@@ -34,6 +38,10 @@ def prior_player_boxes(year, boxes):
             if athlete in rotation:
                 raise ValueError(f"Duplicate positive-minute player row: {game}, {team}, {athlete}")
             rotation[athlete] = minutes
+            if box_statistics is not None:
+                box_statistics[game].append((athlete, np.asarray([minutes, *(
+                    float(row[field] or 0) for field in PLAYER_BOX_FIELDS
+                )])))
             names[athlete] = row["athlete_display_name"]
     return rotations, names
 
@@ -50,7 +58,7 @@ def complete_rotations(box, rotations):
     return sides
 
 
-def player_contributions(boxes, rotations):
+def player_contributions(boxes, rotations, *, prior_values=None):
     usable = []
     prior_team_minutes = defaultdict(Counter)
     total_player_minutes = Counter()
@@ -87,7 +95,12 @@ def player_contributions(boxes, rotations):
                     values.append(minutes / total)
 
     design = coo_matrix((values, (rows, cols)), shape=(len(targets), 2 * n + 2)).tocsr()
-    coefficients = solve_coefficients(design, targets, weights, n, PLAYER_RIDGE, None)
+    priors = None
+    if prior_values is not None:
+        priors = np.array([prior_values.get(athlete, (0.0, 0.0)) for athlete in player_ids]).T
+    coefficients = solve_coefficients(
+        design, targets, weights, n, PLAYER_RIDGE, None, prior_effects=priors,
+    )
     effects = coefficients[1:-1].reshape(2, n)
     league_minutes = [total_player_minutes[player] for player in player_ids]
     effects -= np.average(effects, axis=1, weights=league_minutes)[:, None]

@@ -155,6 +155,23 @@ The [no-venue team rankings](results/team_ratings_no_venue_fit.csv) use the 9.95
 
 Run `python build_team_player_support.py` with the previously downloaded `data/source/player_box_2027.csv` and the roster-prior outputs.
 
+## Experimental player influence on the team ratings
+
+The [EvanMiya player methodology](https://blog.evanmiya.com/p/bayesian-performance-rating) uses box-score-informed priors and regularized adjusted plus-minus estimated from play-by-play. This experiment uses whole-game minutes from box scores to estimate an offensive and defensive effect for each player. A regression learned on the prior season translates individual shooting, scoring, rebounding, assists, turnovers, steals, and blocks into player priors. Current box-stat inputs use only earlier games, with small samples shrunk toward average. Returning players also carry an individual prior-season estimate.
+
+The model estimates a team's offense and defense from the season-to-date minute shares of its players. Then it blends those estimates with the validated team-only ratings. For example, a 25% blend adds one quarter of the gap between the rotation estimate and the team-only estimate. The team-only fit and the backtest's game-conversion formula are the same as before.
+
+| Player influence | Dec. 2025 efficiency MAE | Dec. 2026 efficiency MAE | Dec. 2025 game-margin MAE | Dec. 2026 game-margin MAE |
+| ---: | ---: | ---: | ---: | ---: |
+| 0% | 13.87 | 14.36 | 9.72 | 9.95 |
+| 10% | 13.85 | 14.33 | 9.72 | 9.94 |
+| 25% | 13.82 | 14.28 | 9.72 | 9.92 |
+| 50% | 13.79 | 14.22 | 9.73 | 9.90 |
+
+Efficiency MAE is points per 100 realized possessions. The game figures are points per game on the same existing margin test with a training-only pace and venue adjustment. December 2025 (804 games) selected the 50% weight by efficiency. December 2026 (931 games) was a later comparison. Team-only gap scaling between 1.00 and 1.15 selected 1.00 in 2025, and wider gaps alone worsened December 2026 game-margin MAE. The blend improved efficiency rating error in both samples. Its game-margin improvement was small this December and essentially flat in the earlier season.
+
+Run `python evaluate_player_support.py` with the same archives as the roster-prior evaluation. [Experimental Christmas rankings](results/team_ratings_blended_player_support.csv) · [Weight and scaling comparison](results/player_support_validation.csv)
+
 ## Reproduce
 
 ```bash

@@ -1,0 +1,17 @@
+season_end_year,test_role,method,setting,games,efficiency_margin_mae_per_100,original_game_margin_mae,selected_on_2025
+2026,development,player blend,0.0,804,13.8698,9.7219,false
+2026,development,player blend,0.1,804,13.8487,9.7193,false
+2026,development,player blend,0.25,804,13.8219,9.7183,false
+2026,development,player blend,0.5,804,13.7860,9.7288,true
+2026,development,team gap scaling,1.0,804,13.8698,9.7219,true
+2026,development,team gap scaling,1.05,804,13.8739,9.7647,false
+2026,development,team gap scaling,1.1,804,13.8964,9.8330,false
+2026,development,team gap scaling,1.15,804,13.9358,9.9142,false
+2027,comparison,player blend,0.0,931,14.3634,9.9497,false
+2027,comparison,player blend,0.1,931,14.3268,9.9377,false
+2027,comparison,player blend,0.25,931,14.2806,9.9226,false
+2027,comparison,player blend,0.5,931,14.2204,9.9040,true
+2027,comparison,team gap scaling,1.0,931,14.3634,9.9497,true
+2027,comparison,team gap scaling,1.05,931,14.3086,9.9554,false
+2027,comparison,team gap scaling,1.1,931,14.2818,9.9766,false
+2027,comparison,team gap scaling,1.15,931,14.2789,10.0251,false
