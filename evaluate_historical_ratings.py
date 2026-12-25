@@ -23,8 +23,8 @@ SETUPS = [Setup(*parameters) for parameters in product(
 METRICS = ("holdout", "holdout_neutral", "holdout_site_0", "holdout_site_8")
 
 
-def archive_games(year):
-    cutoff = f"{year - 1}-12-23"
+def archive_team_games(year, cutoff, *, include_postseason=False):
+    season_types = {"2", "3"} if include_postseason else {"2"}
     directory = json.loads((SOURCE / f"espn_d1_teams_{year}.json").read_text(encoding="utf-8"))
     team_ids = {
         entry["team"]["id"] for entry in directory["sports"][0]["leagues"][0]["teams"]
@@ -32,7 +32,7 @@ def archive_games(year):
     schedule = [
         row for row in read_rows(SOURCE / f"mbb_schedule_{year}.csv")
         if row["status_type_name"] == "STATUS_FINAL"
-        and row["season_type"] == "2"
+        and row["season_type"] in season_types
         and row["game_date"] <= cutoff
     ]
     # The directory omits some transitioning programs. Recover them when the
@@ -63,7 +63,6 @@ def archive_games(year):
                 raise ValueError(f"{year}: duplicate team box {key}")
             box_by_team[key] = row
 
-    indices = {team_id: index for index, team_id in enumerate(sorted(team_ids))}
     excluded = Counter()
     games = []
     for row in schedule:
@@ -77,16 +76,26 @@ def archive_games(year):
         if box["box_score_status"] != "ok":
             excluded[box["box_score_status"]] += 1
             continue
-        games.append(Game(
-            day=date.fromisoformat(box["game_date_et"]),
-            home=indices[box["home_team_id"]],
-            away=indices[box["away_team_id"]],
-            home_points=box["home_points"],
-            away_points=box["away_points"],
-            possessions=box["estimated_possessions"],
-            neutral=box["neutral_site"] == "true",
-        ))
-    return games, len(indices), excluded, len(team_ids - base_directory_ids)
+        games.append(box)
+    return games, sorted(team_ids), excluded, len(team_ids - base_directory_ids)
+
+
+def archive_games(year):
+    boxes, team_ids, excluded, added = archive_team_games(year, f"{year - 1}-12-23")
+    indices = {team_id: index for index, team_id in enumerate(team_ids)}
+    return [indexed_game(box, indices) for box in boxes], len(indices), excluded, added
+
+
+def indexed_game(box, indices):
+    return Game(
+        day=date.fromisoformat(box["game_date_et"]),
+        home=indices[box["home_team_id"]],
+        away=indices[box["away_team_id"]],
+        home_points=int(box["home_points"]),
+        away_points=int(box["away_points"]),
+        possessions=float(box["estimated_possessions"]),
+        neutral=box["neutral_site"] == "true",
+    )
 
 
 def evaluate_season(year):

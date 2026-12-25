@@ -126,6 +126,27 @@ Fitting venue jointly with ridge produced these November 30 home-court coefficie
 
 In these opening schedules, the top quarter by November rating played roughly 78–84% of its non-neutral games at home. The bottom quarter played roughly 24–31% at home. The association helps explain why shrinking team strengths with an unpenalized venue coefficient can move more of the observed margin into the fitted venue term.
 
+## Returning minutes and player-value priors
+
+Both passes keep the validated no-recency team fit, squared loss, zero venue in the fit, and three-game ridge. The opening-week roster is frozen for each season after every team has completed its seven-day evidence window (November 16, 2025, or November 13, 2026). The source is the same for both evaluation seasons. This tests a roster prior available in mid-November.
+
+- **Returning minutes** scales each previous-season team effect toward the Division I average in proportion to the fraction of prior minutes that returned. The denominator is all recorded minutes in the prior team's eligible games.
+- **Player contributions** estimates each player's offensive and defensive effect jointly from the previous season's team efficiencies and player minutes. Game rows use the shares of both teams' minutes played by each athlete, and the player coefficients are regularized toward average. This uses whole-game box scores and minutes. Player effects are applied to the new team according to their shares of opening-week minutes. Players with no fitted prior-season value get average effects. The [individual estimates](results/player_contributions_2025-26.csv) are expressed per 100 possessions when on the court. The defensive column is an effect on points allowed.
+- **50/50 blend** takes the simple average of those two priors. All variants update ratings from current box scores using the same ridge strength.
+
+| Prior | Nov. 2025 (663) | Dec. 2025 (804) | Nov. 2026 (808) | Dec. 2026 (931) |
+| --- | ---: | ---: | ---: | ---: |
+| League-average | 14.82 | 13.87 | 15.19 | 14.36 |
+| Returning minutes | 14.46 | 13.73 | 14.91 | **14.09** |
+| Player contributions | **14.36** | **13.64** | **14.65** | 14.13 |
+| 50/50 blend | 14.37 | 13.67 | 14.72 | 14.09 |
+
+Scores are rolling margin MAE per 100 realized possessions. Every game uses ratings fitted before that day and the same evaluation venue term. November games begin at the roster lock. The player coefficients use only the completed previous season. The early November minutes affect estimated roles and require the opening-week lock. The two-season result leaves the incremental December value of player estimates uncertain.
+
+Rebuild with `python evaluate_roster_priors.py`. Besides the historical replay inputs, place the SportsDataverse [2025](https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2025.csv), [2026](https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2026.csv) and [2027](https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2027.csv) player box-score archives under `data/source/`.
+
+[Validation by period and site](results/roster_prior_validation.csv) · [Team prior inputs](results/team_roster_priors_2026-27.csv) · [Returning-minutes ratings](results/team_ratings_returning_minutes.csv) · [Player-contribution ratings](results/team_ratings_player_contributions.csv)
+
 ## Reproduce
 
 ```bash

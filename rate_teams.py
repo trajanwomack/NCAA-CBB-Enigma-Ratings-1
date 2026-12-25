@@ -54,7 +54,7 @@ def read_games(path, team_indices, cutoff):
 
 def fit(
     games, team_count, cutoff, half_life_days=45.0, *, possession_weighting=True,
-    ridge_games=PSEUDO_GAMES, fixed_home_advantage=None, huber_delta=None,
+    ridge_games=PSEUDO_GAMES, fixed_home_advantage=None, huber_delta=None, prior_effects=None,
 ):
     if not games:
         raise ValueError("No eligible games through the requested cutoff")
@@ -85,7 +85,9 @@ def fit(
     design = coo_matrix(
         (values, (rows, columns)), shape=(len(rates), home_column + 1)
     ).tocsr()
-    coefficients = solve_coefficients(design, rates, weights, team_count, ridge_games, huber_delta)
+    coefficients = solve_coefficients(
+        design, rates, weights, team_count, ridge_games, huber_delta, prior_effects=prior_effects,
+    )
     average = coefficients[0]
     offense_effects = coefficients[1:team_count + 1]
     defense_effects = coefficients[team_count + 1:home_column]
@@ -106,13 +108,20 @@ def fit(
     )
 
 
-def solve_coefficients(design, rates, weights, team_count, ridge_games, huber_delta):
+def solve_coefficients(
+    design, rates, weights, team_count, ridge_games, huber_delta, *, prior_effects=None,
+):
     rates = np.asarray(rates)
     weights = np.asarray(weights)
     # Huber reweights game residuals while keeping the ridge penalty quadratic.
     penalty = [0.0] + [np.sqrt(ridge_games)] * (2 * team_count) + [0.0]
     penalty_rows = csr_matrix(diags(penalty))
     penalty_targets = np.zeros(design.shape[1])
+    if prior_effects is not None:
+        prior = np.asarray(prior_effects, dtype=float)
+        if prior.shape != (2, team_count) or not np.isfinite(prior).all():
+            raise ValueError("Provide one finite offensive and defensive prior per team")
+        penalty_targets[1:-1] = np.sqrt(ridge_games) * prior.ravel()
     effective_weights = weights
     previous = None
     for _ in range(150):

@@ -1,0 +1,33 @@
+season_end_year,roster_lock,period,method,subset,games,margin_mae_per_100
+2026,2025-11-16,post-lock November,League-average,all,663,14.8163
+2026,2025-11-16,post-lock November,League-average,neutral,244,15.0237
+2026,2025-11-16,post-lock November,Returning minutes,all,663,14.4634
+2026,2025-11-16,post-lock November,Returning minutes,neutral,244,14.8843
+2026,2025-11-16,post-lock November,Player contributions,all,663,14.3639
+2026,2025-11-16,post-lock November,Player contributions,neutral,244,14.8137
+2026,2025-11-16,post-lock November,50/50 roster blend,all,663,14.3712
+2026,2025-11-16,post-lock November,50/50 roster blend,neutral,244,14.8015
+2026,2025-11-16,December,League-average,all,804,13.8698
+2026,2025-11-16,December,League-average,neutral,68,13.9713
+2026,2025-11-16,December,Returning minutes,all,804,13.7334
+2026,2025-11-16,December,Returning minutes,neutral,68,13.7051
+2026,2025-11-16,December,Player contributions,all,804,13.6423
+2026,2025-11-16,December,Player contributions,neutral,68,13.9217
+2026,2025-11-16,December,50/50 roster blend,all,804,13.6744
+2026,2025-11-16,December,50/50 roster blend,neutral,68,13.7804
+2027,2026-11-13,post-lock November,League-average,all,808,15.1864
+2027,2026-11-13,post-lock November,League-average,neutral,233,13.5642
+2027,2026-11-13,post-lock November,Returning minutes,all,808,14.9106
+2027,2026-11-13,post-lock November,Returning minutes,neutral,233,13.6494
+2027,2026-11-13,post-lock November,Player contributions,all,808,14.6474
+2027,2026-11-13,post-lock November,Player contributions,neutral,233,13.2713
+2027,2026-11-13,post-lock November,50/50 roster blend,all,808,14.7226
+2027,2026-11-13,post-lock November,50/50 roster blend,neutral,233,13.4255
+2027,2026-11-13,December,League-average,all,931,14.3634
+2027,2026-11-13,December,League-average,neutral,92,13.5537
+2027,2026-11-13,December,Returning minutes,all,931,14.0886
+2027,2026-11-13,December,Returning minutes,neutral,92,13.6352
+2027,2026-11-13,December,Player contributions,all,931,14.1329
+2027,2026-11-13,December,Player contributions,neutral,92,13.6679
+2027,2026-11-13,December,50/50 roster blend,all,931,14.0894
+2027,2026-11-13,December,50/50 roster blend,neutral,92,13.6410

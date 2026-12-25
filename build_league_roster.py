@@ -20,14 +20,14 @@ COVERAGE_PATH = ROOT / "data/roster_evidence_coverage_2026-27.csv"
 OFFICIAL_PATH = ROOT / "data/official_preseason_evidence_2026-27.csv"
 
 
-def opening_games(teams):
+def opening_games(teams, season=SEASON):
     schedule = {}
     openers = {}
-    for row in read_rows(SOURCE / f"mbb_schedule_{SEASON}.csv"):
+    for row in read_rows(SOURCE / f"mbb_schedule_{season}.csv"):
         if row["season_type"] != "2" or row["status_type_name"] != "STATUS_FINAL":
             continue
         day = date.fromisoformat(row["game_date"])
-        if day >= date(2026, 12, 1):
+        if day >= date(int(season) - 1, 12, 1):
             continue
         participants = {row["home_id"], row["away_id"]} & teams.keys()
         if not participants:
@@ -38,12 +38,12 @@ def opening_games(teams):
     return schedule, openers
 
 
-def opening_boxes(teams):
-    schedule, openers = opening_games(teams)
-    observed = {}
+def opening_player_records(teams, season=SEASON):
+    schedule, openers = opening_games(teams, season)
+    records = []
     entries = []
     numbered = defaultdict(set)
-    with (SOURCE / f"player_box_{SEASON}.csv").open(newline="", encoding="utf-8") as handle:
+    with (SOURCE / f"player_box_{season}.csv").open(newline="", encoding="utf-8") as handle:
         for row in csv.DictReader(handle):
             game_id, team, athlete = row["game_id"], row["team_id"], row["athlete_id"]
             if game_id not in schedule or not athlete:
@@ -63,6 +63,14 @@ def opening_boxes(teams):
         if not has_jersey and minutes == 0 and numbered[identity] - {athlete}:
             # In the same box, a same-name jersey-less DNP shadowed a numbered row.
             continue
+        records.append((day, game_id, team, athlete, name, minutes))
+    return records, openers
+
+
+def opening_boxes(teams):
+    records, openers = opening_player_records(teams)
+    observed = {}
+    for day, game_id, team, athlete, name, _ in records:
         key = team, athlete
         occurrence = day, game_id
         current = observed.get(key)
