@@ -147,6 +147,14 @@ Rebuild with `python evaluate_roster_priors.py`. Besides the historical replay i
 
 [Validation by period and site](results/roster_prior_validation.csv) · [Team prior inputs](results/team_roster_priors_2026-27.csv) · [Returning-minutes ratings](results/team_ratings_returning_minutes.csv) · [Player-contribution ratings](results/team_ratings_player_contributions.csv)
 
+## Player context for the validated rankings
+
+The [no-venue team rankings](results/team_ratings_no_venue_fit.csv) use the 9.95 December game-margin setup: full-season results through December 23, no recency weighting, no venue term in the fit, squared loss, and three-game ridge around the league average. [Rankings with player context](results/team_ratings_player_support.csv) retain the same rank, offense, defense, and net values. They show which three players logged the most minutes, their combined share of player minutes, returning minutes, and the separate opening-rotation prior.
+
+[Rotation-leader stats](results/team_player_support_details.csv) show current scoring, assists, rebounds, turnovers, steals, blocks, and true shooting in the same eligible Division I games. Each leader is selected by total minutes and per-game stats use games played. The player prior column comes from the previous season. Blank means no prior value was available. These columns describe who produced the team results and provide a roster cross-check. The score used to sort teams is the original adjusted net efficiency.
+
+Run `python build_team_player_support.py` with the previously downloaded `data/source/player_box_2027.csv` and the roster-prior outputs.
+
 ## Reproduce
 
 ```bash

@@ -1,0 +1,366 @@
+rank,team_id,team,games_used,adj_offense,adj_defense,adj_net,through,games_with_player_boxes,top_three_by_minutes,top_three_minute_share,prior_season_minute_share_returned,opening_rotation_net_prior,opening_rotation_share_with_player_prior
+1,356,Illinois Fighting Illini,12,136.058,93.786,42.272,2026-12-23,12,Ethan Brown | Andrej Stojakovic | Quentin Coleman,0.3814,0.5729,10.1002,0.4775
+2,248,Houston Cougars,13,122.229,89.548,32.681,2026-12-23,13,Dedan Thomas Jr. | Mercy Miller | Joseph Tugler,0.4281,0.2342,14.7272,0.8750
+3,238,Vanderbilt Commodores,13,122.899,90.423,32.476,2026-12-23,13,Tyler Tanner | Chandler Bing | Berke Buyuktuncel,0.4031,0.2545,15.2839,0.8025
+4,26,UCLA Bruins,13,123.035,91.850,31.185,2026-12-23,13,Nikola Kusturica | Jaylen Petty | Eric Dailey Jr.,0.4136,0.4724,17.1559,0.7182
+5,2390,Miami Hurricanes,14,120.665,90.803,29.862,2026-12-23,14,Acaden Lewis | Shelton Henderson | Dante Allen,0.4241,0.4250,16.9506,0.8550
+6,251,Texas Longhorns,13,122.119,92.531,29.588,2026-12-23,13,Isaiah Johnson | Austin Goosby | David Punch,0.4133,0.1321,8.2197,0.5550
+7,328,Utah State Aggies,13,126.125,96.859,29.266,2026-12-23,13,Dallin Hall | Mason Falslev | Solomon Callaghan,0.4531,0.2571,10.3178,0.7250
+8,2305,Kansas Jayhawks,13,121.837,92.805,29.032,2026-12-23,13,Tre White | Leroy Blyden Jr. | Taylen Kinney,0.4290,0.3922,11.0306,0.6566
+9,84,Indiana Hoosiers,14,124.283,95.351,28.932,2026-12-23,14,Darren Harris | Aiden Sherrell | Markus Burton,0.4150,0.1717,15.9872,0.8700
+10,99,LSU Tigers,12,124.552,95.801,28.750,2026-12-23,12,Donovan Dent | Skyy Clark | Mo Dioubate,0.4489,0.0000,14.4813,0.6417
+11,150,Duke Blue Devils,13,118.470,89.800,28.669,2026-12-23,13,John Blackwell | Dame Sarr | Cayden Boozer,0.3959,0.4317,20.6934,0.5725
+12,258,Virginia Cavaliers,13,121.399,93.275,28.125,2026-12-23,13,Johann Grunloh | Sam Lewis | Thijs De Ridder,0.4271,0.5140,16.7308,0.7637
+13,269,Marquette Golden Eagles,14,118.386,90.451,27.935,2026-12-23,14,Royce Parham | Adrien Stevens | Sananda Fru,0.4064,0.6020,8.4915,0.8100
+14,277,West Virginia Mountaineers,14,122.677,95.038,27.640,2026-12-23,14,Miles Sadler | Joson Sanon | Brenen Lorient,0.3825,0.2125,12.0059,0.7150
+15,158,Nebraska Cornhuskers,13,122.744,95.352,27.392,2026-12-23,13,Pryce Sandfort | Braden Frager | Cale Jacobsen,0.4339,0.3983,14.1460,0.8925
+16,12,Arizona Wildcats,13,123.162,95.925,27.237,2026-12-23,13,Derek Dixon | JJ Mandaquit | Caleb Holt,0.4581,0.2749,18.5066,0.6675
+17,145,Ole Miss Rebels,13,117.717,90.984,26.733,2026-12-23,13,Adam Clark | Ilias Kamardine | Corey Stephenson,0.4277,0.2970,7.7630,0.8250
+18,2599,St. John's Red Storm,14,120.228,93.605,26.623,2026-12-23,14,Quinn Ellis | Keyshawn Hall | Tounde Yessoufou,0.4514,0.1778,13.9655,0.7025
+19,41,UConn Huskies,13,120.721,94.111,26.610,2026-12-23,13,Colben Landrew | Jayden Ross | Silas Demary Jr.,0.4531,0.4728,17.4514,0.7875
+20,30,USC Trojans,14,116.959,90.859,26.100,2026-12-23,14,Alijah Arenas | Rodney Rice | KJ Lewis,0.4069,0.2443,3.1757,0.7387
+21,57,Florida Gators,13,124.765,99.005,25.760,2026-12-23,13,Thomas Haugh | Denzel Aberdeen | Alex Condon,0.4638,0.7880,27.5393,0.8950
+22,252,BYU Cougars,14,120.657,94.943,25.714,2026-12-23,14,Bruce Branch III | Tyler Betsey | Jaxon Kohler,0.3775,0.2666,15.0182,0.6800
+23,2641,Texas Tech Red Raiders,12,112.160,86.787,25.373,2026-12-23,12,Cruz Davis | Dra Gibbs-Lawhorn | Darrion Williams,0.4323,0.3418,8.4450,0.8250
+24,197,Oklahoma State Cowboys,13,120.323,96.513,23.810,2026-12-23,13,Kashie Natt | Jacob Walker | Anthony Felesi,0.3969,0.3211,2.0594,0.6900
+25,183,Syracuse Orange,13,118.779,95.732,23.048,2026-12-23,13,Ryan Moesch | Sadiq White Jr. | Mark Morano,0.3715,0.1563,4.5628,0.7125
+26,127,Michigan State Spartans,13,118.563,95.777,22.786,2026-12-23,13,Jeremy Fears Jr. | Jordan Scott | Jasiah Jervis,0.3927,0.6044,14.3324,0.6275
+27,66,Iowa State Cyclones,13,110.969,88.316,22.653,2026-12-23,13,Tamin Lipsey | Ryan Prather Jr. | Tre Singleton,0.4460,0.5309,14.1912,0.9850
+28,2,Auburn Tigers,13,117.888,95.308,22.580,2026-12-23,13,Thomas Dowd | Tahaad Pettiford | Adam Olsen,0.3573,0.3451,9.7495,0.7375
+29,245,Texas A&M Aggies,13,118.288,95.843,22.446,2026-12-23,13,Jordan Pope | Mackenzie Mgbako | Jalen Shelley,0.3636,0.2603,10.4349,0.9115
+30,2250,Gonzaga Bulldogs,11,118.402,96.385,22.016,2026-12-23,11,Davis Fogle | Braden Huff | Isiah Harwell,0.4480,0.1369,21.4961,0.8030
+31,21,San Diego State Aztecs,12,117.596,95.601,21.995,2026-12-23,12,Elzie Harrington | Latrell Davis | Chance Gladden,0.4266,0.1418,1.6104,0.6325
+32,2628,TCU Horned Frogs,13,119.409,99.027,20.382,2026-12-23,13,Brock Harding | Micah Robinson | Tanner Toolson,0.4411,0.5073,10.6907,0.6800
+33,152,NC State Wolfpack,14,122.449,102.197,20.251,2026-12-23,14,Paul McNeil Jr. | Preston Edmead | Ven-Allen Lubin,0.4742,0.2808,13.4053,0.9150
+34,2132,Cincinnati Bearcats,13,115.428,95.323,20.105,2026-12-23,13,MJ Collins Jr. | Tyler Tejada | Elijah Perryman,0.3769,0.0020,10.4135,0.9050
+35,239,Baylor Bears,11,115.612,95.702,19.910,2026-12-23,11,Kayden Mingo | Isaac Williams IV | Dylan Mingo,0.3793,0.2461,2.4141,0.6450
+36,2294,Iowa Hawkeyes,13,120.926,101.275,19.651,2026-12-23,13,Cooper Koch | Isaia Howard | Tate Sage,0.4334,0.5638,15.1485,0.7475
+37,135,Minnesota Golden Gophers,13,118.015,98.566,19.449,2026-12-23,13,Kyan Evans | Isaac Asuma | Jaylen Crocker-Johnson,0.4590,0.6046,12.1430,0.9725
+38,221,Pittsburgh Panthers,14,114.923,95.888,19.035,2026-12-23,14,Jonathan Powell | Naithan George | Chase Foster,0.4896,0.0194,3.6587,0.8400
+39,2633,Tennessee Volunteers,13,113.129,94.282,18.847,2026-12-23,13,DeWayne Brown II | Terrence Hill Jr. | Juke Harris,0.3923,0.0947,6.6337,0.9700
+40,96,Kentucky Wildcats,13,118.395,99.664,18.731,2026-12-23,13,Milan Momcilovic | Malachi Moreno | Zoom Diallo,0.4373,0.2141,14.6451,0.6725
+41,93,Murray State Racers,14,115.977,97.373,18.604,2026-12-23,14,Roman Domon | Brigham Rogers | Brayden Shorter,0.3893,0.2764,3.6640,0.6625
+42,2567,SMU Mustangs,14,115.562,97.208,18.354,2026-12-23,14,Oziyah Sellers | Jaden Toombs | David Terrell Jr.,0.3839,0.1578,2.0428,0.7275
+43,259,Virginia Tech Hokies,14,116.886,98.931,17.955,2026-12-23,14,Ben Hammond | Amani Hansberry | Isaiah Elohim,0.4172,0.3719,12.4755,0.9650
+44,344,Mississippi State Bulldogs,13,116.776,98.986,17.791,2026-12-23,13,Josh Hubbard | RJ Johnson | Kimani Hamilton,0.4035,0.2103,4.8818,0.7925
+45,45,George Washington Revolutionaries,13,114.992,97.252,17.740,2026-12-23,13,Lovro Urbiha | Jean Aranguren | Omari Witherspoon,0.3878,0.1206,6.1819,0.7975
+46,333,Alabama Crimson Tide,13,120.753,103.210,17.543,2026-12-23,13,Amari Allen | Aden Holloway | Drew Fielder,0.3854,0.3359,12.2790,0.6067
+47,8,Arkansas Razorbacks,13,117.461,100.217,17.244,2026-12-23,13,Billy Richmond III | Davion Thompson | Jordan Smith Jr.,0.4330,0.1569,4.5391,0.3449
+48,87,Notre Dame Fighting Irish,14,119.896,102.696,17.200,2026-12-23,14,Braeden Smith | Brady Koehler | Braeden Shrewsberry,0.4417,0.3425,3.6046,0.8075
+49,97,Louisville Cardinals,13,116.876,99.723,17.153,2026-12-23,13,Jackson Shelstad | Adrian Wooley | Flory Bidunga,0.4685,0.1129,17.1955,0.8125
+50,156,Creighton Bluejays,14,115.411,98.298,17.113,2026-12-23,14,Wes Enis | BJ Davis | Austin Swartz,0.4135,0.3916,6.6337,0.7950
+51,2253,Grand Canyon Lopes,13,115.569,98.518,17.051,2026-12-23,13,Dylan Darling | Jaden Henley | Tre Holloman,0.4076,0.4718,14.0485,0.9975
+52,305,DePaul Blue Demons,13,109.735,92.800,16.935,2026-12-23,13,Layden Blocker | Noah Meeusen | Ade Popoola,0.3987,0.3468,8.3386,0.9975
+53,142,Missouri Tigers,14,116.583,99.820,16.763,2026-12-23,14,Jason Crowe Jr. | Bryson Tiller | Toni Bryant,0.4130,0.3616,14.4260,0.7083
+54,164,Rutgers Scarlet Knights,12,118.176,101.569,16.607,2026-12-23,12,Tariq Francis | Lino Mark | Darren Buchanan Jr.,0.3860,0.5334,1.9532,0.7650
+55,194,Ohio State Buckeyes,14,119.051,102.464,16.587,2026-12-23,14,John Mobley Jr. | Amare Bynum | Justin Pippen,0.4554,0.3348,11.0741,0.7175
+56,2752,Xavier Musketeers,14,111.026,94.456,16.570,2026-12-23,14,Tru Washington | Filip Borovicanin | Jovan Milicevic,0.3807,0.2860,11.9376,0.8225
+57,2608,Saint Mary's Gaels,14,121.073,104.571,16.503,2026-12-23,14,Mantas Juzenas | Joshua Dent | Vangelis Zougris,0.4897,0.2659,12.6927,0.8015
+58,2509,Purdue Boilermakers,14,119.175,102.749,16.426,2026-12-23,14,Daniel Jacobsen | C.J. Cox | Antione West Jr,0.4128,0.4119,21.1440,0.6481
+59,2550,Seton Hall Pirates,14,108.300,92.082,16.219,2026-12-23,14,Roddie Anderson III | Elijah Fisher | Trey Parker,0.3674,0.1788,1.1409,0.8507
+60,154,Wake Forest Demon Deacons,13,119.035,102.946,16.088,2026-12-23,13,Kevair Kennedy | Gavin Placide | Justin Ray,0.4652,0.0445,8.6126,0.7032
+61,130,Michigan Wolverines,13,116.228,100.866,15.362,2026-12-23,13,Trey McKenney | Elliot Cadeau | J.P. Estrella,0.4319,0.3596,27.6898,0.8150
+62,9,Arizona State Sun Devils,13,115.145,99.836,15.309,2026-12-23,13,Paulius Murauskas | Joel Foxwell | Dillan Shaw,0.5408,0.0920,9.0130,0.7250
+63,25,California Golden Bears,13,115.820,100.625,15.195,2026-12-23,13,Nojus Indrusaitis | Michael Cooper | Jordan Ross,0.4108,0.2050,8.2415,0.9112
+64,2724,Wichita State Shockers,12,116.554,101.425,15.129,2026-12-23,12,Kenyon Giles | Jahari Long | Dillon Battie,0.4109,0.7130,3.9912,0.9950
+65,326,Texas State Bobcats,15,116.418,101.378,15.040,2026-12-23,15,Paul Djobet | DJ Hall | Robert Fields,0.3970,0.5475,-7.7179,0.8275
+66,153,North Carolina Tar Heels,13,113.552,98.541,15.011,2026-12-23,13,Terrence Brown | Matt Able | Jarin Stevenson,0.4194,0.1701,8.4778,0.7125
+67,139,Saint Louis Billikens,13,118.094,103.101,14.993,2026-12-23,13,Quentin Jones | Trey Green | Ishan Sharma,0.4296,0.5847,17.4233,0.9050
+68,38,Colorado Buffaloes,13,115.103,100.201,14.902,2026-12-23,13,Barrington Hargress | Alex Dickeson | Josiah Sanders,0.4345,0.3652,3.8920,0.7816
+69,2507,Providence Friars,14,108.178,93.298,14.880,2026-12-23,14,Malik Mack | Miles Byrd | Jacob Bannarbie,0.3968,0.1263,13.3546,0.8450
+70,52,Florida State Seminoles,14,117.454,102.579,14.874,2026-12-23,14,Sebastian Rancik | Kam Taylor | Elisee Assui,0.4086,0.1592,6.5075,0.6775
+71,204,Oregon State Beavers,15,120.212,105.654,14.558,2026-12-23,15,Josiah Lake II | DeShawn Gory | Legend Smiley,0.4238,0.1682,8.5433,0.8850
+72,2670,VCU Rams,13,118.004,103.532,14.472,2026-12-23,13,Blake Harper | Nyk Lewis | Lazar Djokovic,0.4291,0.5943,12.2308,0.9675
+73,235,Memphis Tigers,13,115.963,101.505,14.458,2026-12-23,13,Jayden Reid | Tylik Weeks | Rihards Vavers,0.4472,0.1110,3.6081,0.9800
+74,167,New Mexico Lobos,13,115.689,101.394,14.295,2026-12-23,13,Jake Hall | Uriah Tenette | Tunde Vahlberg Fasasi,0.4505,0.3274,3.9613,0.6625
+75,2116,UCF Knights,14,118.413,104.167,14.246,2026-12-23,14,Dior Johnson | Riley Kugel | Arturo Dean,0.4100,0.3118,-0.0925,0.8565
+76,61,Georgia Bulldogs,13,114.874,100.670,14.204,2026-12-23,13,Blue Cain | Marcus Millender | Kanon Catchings,0.4267,0.4424,18.7947,0.8650
+77,2579,South Carolina Gamecocks,13,112.502,98.472,14.030,2026-12-23,13,Kory Mincy | Juan Fernandez | Camden Heide,0.4158,0.1027,11.6814,0.7925
+78,2440,Nevada Wolf Pack,12,114.408,100.563,13.844,2026-12-23,12,Elijah Price | Styles Phipps | Vaughn Weems,0.4230,0.3611,4.2810,0.8729
+79,2086,Butler Bulldogs,14,114.185,100.941,13.244,2026-12-23,14,Eduardo Klafke | Asim Djulovic | Jalen Jackson,0.4214,0.1177,5.7838,0.7383
+80,2272,High Point Panthers,14,111.069,97.843,13.226,2026-12-23,14,Braden Hausen | CJ Brown | Isaac Garrett,0.3689,0.3146,8.3206,0.9100
+81,275,Wisconsin Badgers,13,109.025,95.818,13.207,2026-12-23,13,Owen Foxwell | Braeden Carrington | Nolan Winter,0.4114,0.4451,11.4109,0.7980
+82,2547,Seattle U Redhawks,13,109.401,96.596,12.805,2026-12-23,13,Will Heimbrodt | Tyler Boston | Halvine Dzellat,0.4236,0.4643,2.0363,0.7575
+83,2483,Oregon Ducks,12,118.190,105.609,12.581,2026-12-23,12,Fred Payne | Andrew Meadow | Malique Ewin,0.3818,0.2068,14.3489,0.8950
+84,202,Tulsa Golden Hurricane,12,111.567,99.181,12.387,2026-12-23,12,Myles Rigsby | Jaylen Lawal | Chris Loofe,0.3970,0.1476,4.5114,0.8035
+85,2166,Davidson Wildcats,14,110.460,98.109,12.352,2026-12-23,14,Josh Scovens | Nick Janowski | Sam Brown,0.4895,0.4525,3.1902,0.8900
+86,222,Villanova Wildcats,13,110.392,98.254,12.138,2026-12-23,13,Tyler Perkins | Jake Fiegen | Devin Royal,0.4842,0.2679,9.6055,0.7300
+87,120,Maryland Terrapins,13,114.351,102.304,12.048,2026-12-23,13,Pharrel Payne | Mike McNair Jr. | DJ Wagner,0.4015,0.2454,3.8782,0.7550
+88,103,Boston College Eagles,14,114.383,102.530,11.853,2026-12-23,14,Armoni Zeigler | Zak Smrekar | Money Williams,0.4664,0.0002,-6.7260,0.8170
+89,68,Boise State Broncos,13,113.113,101.347,11.766,2026-12-23,13,Damari Wheeler-Thomas | Dovydas Butka | Spencer Ahrens,0.4577,0.2725,6.8258,0.9598
+90,2244,George Mason Patriots,13,109.239,97.492,11.747,2026-12-23,13,Brayden O'Connor | Baraka Okojie | Makhai Valentine,0.4152,0.1461,-4.8169,0.8675
+91,201,Oklahoma Sooners,13,110.861,99.306,11.555,2026-12-23,13,B.J. Edwards | Derrion Reid | Pop Isaacs,0.4315,0.3841,22.2813,0.9225
+92,2541,Santa Clara Broncos,15,114.705,103.454,11.251,2026-12-23,15,Jake Ensminger | Brad Longcor III | Elijah Mahi,0.3808,0.5492,14.0936,0.7733
+93,2635,Tennessee Tech Golden Eagles,12,118.374,107.620,10.753,2026-12-23,12,Caleb Sanders | Trent Mosquera | De'Ante Green,0.3790,0.1734,-1.3215,0.6678
+94,2540,UC Santa Barbara Gauchos,10,110.636,99.888,10.749,2026-12-23,10,CJ Shaw | Aidan Mahaney | Miro Little,0.4172,0.5480,5.6597,0.9400
+95,2751,Wyoming Cowboys,13,113.895,103.181,10.714,2026-12-23,13,Nasir Meyer | Khaden Bennett | Uriyah Rojas,0.4445,0.4320,4.4645,0.6525
+96,24,Stanford Cardinal,14,108.484,97.857,10.627,2026-12-23,14,Nick Townsend | Julius Price | Aziz Olajuwon,0.4509,0.1701,2.3369,0.5225
+97,46,Georgetown Hoyas,14,118.338,108.533,9.805,2026-12-23,14,Jaland Lowe | Kayvaun Mulready | Elmarko Jackson,0.5068,0.3092,8.5316,0.8975
+98,58,South Florida Bulls,14,116.740,107.307,9.432,2026-12-23,14,Sonny Wilson | Chris Davis Jr. | Mike James,0.4761,0.1347,1.6385,0.9525
+99,98,Western Kentucky Hilltoppers,11,110.766,102.329,8.437,2026-12-23,11,Sharron Young | Teagan Moore | Armelo Boone,0.4336,0.3798,3.2641,0.6983
+100,2429,Charlotte 49ers,13,113.327,104.991,8.336,2026-12-23,13,Keyshuan Tillery | Dorian Finister | Chaze Harris,0.3809,0.0916,3.4614,0.8195
+101,213,Penn State Nittany Lions,14,111.703,103.787,7.917,2026-12-23,14,Dasonte Bowen | Thomas Allard | Josh Reed,0.4077,0.2644,-0.0894,0.6406
+102,227,Rhode Island Rams,12,112.184,104.460,7.723,2026-12-23,12,Dylan Williamson | Jason Fontenet II | Jonah Hinton,0.4297,0.3144,0.1578,0.7925
+103,300,UC Irvine Anteaters,10,109.384,102.217,7.167,2026-12-23,10,Tama Isaac | Nils Cooper | Jovan Jester Jr.,0.4209,0.4026,0.9684,0.5875
+104,36,Colorado State Rams,14,113.020,105.948,7.072,2026-12-23,14,Jase Butler | Josh Pascarelli | Carey Booth,0.4495,0.5833,5.4865,0.8775
+105,2750,Wright State Raiders,12,112.579,105.636,6.944,2026-12-23,12,Kellen Pickett | Ilija Milijasevic | Andrea Holden,0.4447,0.3211,-0.2530,0.7175
+106,2350,Loyola Chicago Ramblers,12,105.729,98.896,6.832,2026-12-23,12,Guillaume Grotzinger | Jayden Dawson | Dayan Nessah,0.3682,0.1457,3.1442,0.7850
+107,228,Clemson Tigers,14,107.680,101.025,6.656,2026-12-23,14,Ace Buckner | Cole Certa | Chase Thompson,0.4736,0.2835,14.0167,0.9675
+108,350,UNC Wilmington Seahawks,11,115.993,109.449,6.544,2026-12-23,11,Tahlan Pettway | Patrick Wessler | Gavin Walsh,0.4639,0.2347,1.7937,0.7125
+109,2603,Saint Joseph's Hawks,12,103.370,96.835,6.535,2026-12-23,12,Khaafiq Myers | BJ Ranson | Sean Logan,0.4445,0.3597,4.6756,0.7482
+110,301,San Diego Toreros,13,110.145,103.642,6.504,2026-12-23,13,Dusty Stromer | Marqui Worthy Jr. | Davion Hill,0.3966,0.0398,-2.6817,0.6752
+111,193,Miami (OH) RedHawks,11,111.903,105.536,6.366,2026-12-23,11,Evan Ipsaro | Almar Atlason | Luke Skaljac,0.4268,0.4768,2.1236,0.9575
+112,264,Washington Huskies,11,111.751,105.414,6.337,2026-12-23,11,Ryan Beasley | LeJuan Watts | Nikola Dzepina,0.4727,0.2087,10.1469,0.9950
+113,2006,Akron Zips,9,108.819,102.652,6.167,2026-12-23,9,Tahj Staveskie | Evan Mahaffey | Ty Pence,0.4678,0.2571,-0.9277,0.9900
+114,256,James Madison Dukes,13,111.298,105.228,6.070,2026-12-23,13,Preston Fowler | Brandon Lee | Adrian Myers,0.4213,0.1468,-3.7298,0.9123
+115,179,St. Bonaventure Bonnies,13,110.324,104.465,5.859,2026-12-23,13,Taj Au-Duke | Zach Philipkoski | Ilia Ermakov,0.4411,0.1337,-1.0667,0.3500
+116,2168,Dayton Flyers,14,109.641,103.855,5.786,2026-12-23,14,Tristian Ford | Aiden Derkack | Grant Randall,0.4237,0.2455,3.0655,0.6541
+117,2335,Liberty Flames,11,116.391,110.718,5.673,2026-12-23,11,Cooper Campbell | Eli Sancomb | Eli Herbert,0.4876,0.0842,0.8924,0.4600
+118,295,Old Dominion Monarchs,12,109.999,104.532,5.467,2026-12-23,12,Zacch Wiggins | Bubu Benjamin | Jared Turner,0.4594,0.2876,-0.7579,0.6167
+119,2439,UNLV Rebels,13,110.682,105.323,5.359,2026-12-23,13,Cam Miles | Tyrin Jones | Sebastian Mack,0.3915,0.2331,0.1331,0.8275
+120,2306,Kansas State Wildcats,13,108.751,103.480,5.271,2026-12-23,13,Brandon Rechsteiner | Jaden Schutt | Brock Vice,0.4206,0.0497,8.6524,0.8675
+121,2377,McNeese Cowboys,11,113.657,108.624,5.033,2026-12-23,11,Elijah Moore | Larry Johnson | Dellquan Warren,0.4709,0.3058,3.1878,0.8550
+122,257,Richmond Spiders,13,113.048,108.360,4.688,2026-12-23,13,Derin Saran | Jamie Kaiser Jr. | Aiden Argabright,0.4576,0.2202,-1.4701,0.8717
+123,2230,Fordham Rams,12,109.110,104.717,4.393,2026-12-23,12,Lateef Patrick Jr. | Amir Lindsey | Abass Bodija,0.3949,0.4994,-0.1990,0.8668
+124,2287,Illinois State Redbirds,12,112.165,108.098,4.067,2026-12-23,12,Johnny Kinziger | Malik Messina-Moore | Mason Klabo,0.4706,0.3428,-0.8624,0.7882
+125,2534,Sam Houston Bearkats,11,107.470,103.594,3.876,2026-12-23,11,Aidan McDowell | Jacobe Coleman | Justin Begg,0.4218,0.2313,1.9990,0.4750
+126,276,Marshall Thundering Herd,12,105.420,101.626,3.795,2026-12-23,12,Noah Otshudi | Bryce Slay | Emmanuel Manyuon,0.4448,0.2553,-0.6266,0.9398
+127,2026,App State Mountaineers,12,107.041,103.361,3.681,2026-12-23,12,Jaylen Colon | Ben Kopetzki | Chad Moodie,0.4701,0.2169,-3.0710,0.3625
+128,2032,Arkansas State Red Wolves,13,110.762,107.269,3.493,2026-12-23,13,Layne Taylor | Tameron Ferguson | Jordan Pyke,0.3978,0.0520,0.0048,0.5000
+129,231,Furman Paladins,12,111.192,108.195,2.997,2026-12-23,12,Tom House | Charles Johnston | Marcus Kell,0.4132,0.4111,-2.8025,0.7933
+130,2239,Cal State Fullerton Titans,10,109.261,106.367,2.893,2026-12-23,10,Joshua Ward | Christian Williams | Matthew Willenborg,0.4300,0.4941,0.5127,0.4250
+131,82,UIC Flames,12,106.868,104.058,2.810,2026-12-23,12,Mekhi Lowery | Rashund Washington Jr. | Benny Gealer,0.4479,0.5899,2.8580,0.8125
+132,147,Montana State Bobcats,10,109.268,106.473,2.795,2026-12-23,10,Cavin Holden | Jeremiah Davis | Jed Miller,0.4080,0.6632,1.7276,0.9175
+133,2539,San Francisco Dons,14,103.514,100.969,2.545,2026-12-23,14,Dylan Bordon | Yoav Vitlem | Andrew Hilman,0.4409,0.0112,6.1819,0.3666
+134,2492,Pepperdine Waves,12,111.314,109.095,2.220,2026-12-23,12,Evan Haywood | Jahari Williamson | Petar Majstorovic,0.4591,0.0496,-5.1731,0.6656
+135,338,Kennesaw State Owls,10,103.966,101.776,2.190,2026-12-23,10,Kyler Theophile | Jacoby Hill | Avery Thomas II,0.3880,0.3058,2.1770,0.6200
+136,219,Pennsylvania Quakers,12,109.268,107.132,2.136,2026-12-23,12,Michael Zanoni | TJ Power | Lucas Lueth,0.5017,0.7764,0.9771,0.9200
+137,23,San José State Spartans,13,110.293,108.327,1.966,2026-12-23,13,Mekhi Mason | Joey Chammaa | JaVaughn Hannah,0.4616,0.0840,6.4409,0.8950
+138,249,North Texas Mean Green,12,103.254,101.289,1.964,2026-12-23,12,Je'Shawn Stevenson | Cash Chavis | Aeneas Alexander,0.4300,0.4369,0.1407,0.5775
+139,48,Delaware Blue Hens,11,107.321,105.402,1.918,2026-12-23,11,DeShawn Harris-Smith | Nick Petronio | Chuck Bailey III,0.4752,0.2518,-3.0609,0.7975
+140,2711,Western Michigan Broncos,10,106.166,104.839,1.327,2026-12-23,10,Jaylen Washington | Tanner Hayhurst | Adam Harakow,0.4307,0.0000,-1.4702,0.8400
+141,79,Southern Illinois Salukis,12,110.703,109.565,1.138,2026-12-23,12,Jalen Haynes | Jeremiah Jackson | Damien Mayo Jr.,0.4675,0.4040,2.3694,0.4900
+142,2674,Valparaiso Beacons,11,106.161,105.091,1.070,2026-12-23,11,Rakim Chaney | JT Pettigrew | Carter Hopoi,0.4378,0.4759,-2.5163,0.8000
+143,171,Columbia Lions,12,109.271,108.247,1.025,2026-12-23,12,Connor Igoe | Gerard O'Keefe | Mason Ritter,0.4194,0.5488,-2.2597,0.6325
+144,77,Northwestern Wildcats,13,107.236,106.224,1.012,2026-12-23,13,LA Pratt | Jake West | Angelo Ciaravino,0.4659,0.2176,0.8379,0.9825
+145,2638,UTEP Miners,11,106.565,105.559,1.006,2026-12-23,11,Reese Miller | Leif Moeller | Jace Whiting,0.3953,0.0000,-4.8639,0.5850
+146,104,Boston University Terriers,12,108.325,107.321,1.003,2026-12-23,12,Kyrone Alexander | Sam Hughes | Azmar Abdullah,0.4581,0.4118,-3.2778,0.5125
+147,2900,St. Thomas Tommies,15,111.665,110.862,0.803,2026-12-23,15,Hayden Tibbits | Jeremy Lorenz | Carter Bjerke,0.4255,0.2763,1.4524,0.8133
+148,279,Pacific Tigers,13,106.200,105.412,0.787,2026-12-23,13,Adriel Nyorha | CJ Jones | Jaion Pitt,0.4958,0.0842,1.5388,0.9125
+149,218,Temple Owls,13,110.888,110.138,0.750,2026-12-23,13,Derrian Ford | Cam Scott | Gavin Griffiths,0.4565,0.3431,0.4220,0.7050
+150,2110,Central Arkansas Bears,10,107.443,106.709,0.735,2026-12-23,10,Luke Moore | Ty Robinson | Cole McCormick,0.4090,0.5735,0.5246,0.7475
+151,242,Rice Owls,12,109.167,108.432,0.734,2026-12-23,12,Carmelo Adkins | Jaxson Thompson | Jimmy Oladokun Jr.,0.3950,0.3500,-3.3965,0.6250
+152,2619,Stony Brook Seawolves,11,107.143,106.534,0.609,2026-12-23,11,Morris Ugusuk | Bryan Ndjonga | Jaden Daughtry,0.4593,0.3370,-6.6001,0.8200
+153,119,Towson Tigers,12,101.323,100.847,0.475,2026-12-23,12,Jaquan Womack | Zion Stanford | Ben Roseborough,0.4230,0.2521,-2.4389,0.6350
+154,113,Massachusetts Minutemen,11,99.953,99.617,0.336,2026-12-23,11,Jordan Clayton | Dwayne Wimbley Jr. | Danny Carbuccia,0.4701,0.4136,-3.2971,0.7750
+155,2634,Tennessee State Tigers,8,101.639,101.352,0.287,2026-12-23,8,Ty-Laur Johnson | Aaron Bradshaw | Jayden Jones,0.4156,0.0717,-4.0626,0.7150
+156,59,Georgia Tech Yellow Jackets,14,107.623,107.350,0.273,2026-12-23,14,Tylis Jordan | Kam Craft | Victor Valdes,0.3907,0.1417,0.5351,0.6750
+157,2348,Louisiana Tech Bulldogs,13,100.372,100.227,0.144,2026-12-23,13,Jaylen Fenner | Kyran Tilley | Braylon Wenger,0.4817,0.1006,0.6901,0.1278
+158,2617,Stephen F. Austin Lumberjacks,11,108.988,108.927,0.061,2026-12-23,11,Narit Chotikavanic | Erik Makke | MJ Russell,0.3807,0.2383,-2.8276,0.7350
+159,195,Ohio Bobcats,11,110.313,110.283,0.030,2026-12-23,11,Jackson Paveletzke | Dusan Makitan | Javan Simmons,0.4814,0.3897,-4.7745,0.5750
+160,2561,Siena Saints,14,112.239,112.213,0.026,2026-12-23,14,Pace Prosser | Trent Egbiremolen | Tim Ibukunoluwa,0.5032,0.2155,-2.9530,0.2425
+161,2184,Duquesne Dukes,12,108.617,108.658,-0.041,2026-12-23,12,Yoav Berman | Kerem Konan | Jake DiMichele,0.4217,0.2911,0.6038,0.7995
+162,2277,Houston Christian Huskies,11,111.830,111.936,-0.106,2026-12-23,11,Max Alexander | Chris Mubiru | D'Aundre Samuels,0.4263,0.2074,-4.2855,0.6692
+163,62,Hawai'i Rainbow Warriors,10,102.920,103.076,-0.155,2026-12-23,10,Chance Trujillo | Bol Dengdit | Jaden Matingou,0.4336,0.0995,-0.9039,0.5167
+164,2229,Florida International Panthers,11,107.621,107.809,-0.188,2026-12-23,11,Tijan Saine Jr. | Trey Beamer | Corey Caulker,0.4297,0.0000,-5.8540,0.3881
+165,2181,Drake Bulldogs,13,106.939,107.133,-0.195,2026-12-23,13,Owen Larson | Dre Kindell | Jon Carroll,0.4677,0.4622,-1.6487,0.6725
+166,2934,Cal State Bakersfield Roadrunners,10,103.699,103.927,-0.228,2026-12-23,10,Jaden Alexander | Bryce Cofield | Kjay Bradley,0.4825,0.0585,0.0812,0.4625
+167,2502,Portland State Vikings,10,106.846,107.266,-0.420,2026-12-23,10,Yaroslav Nikonov | Jaquay Randolph | Dennis Johnson III,0.4622,0.0258,4.9072,0.3434
+168,2571,South Dakota State Jackrabbits,12,111.059,111.486,-0.427,2026-12-23,12,EJ Ryans | Davis Kern | Joe Sayler,0.4705,0.4199,-1.6102,0.6825
+169,2309,Kent State Golden Flashes,11,104.518,105.026,-0.508,2026-12-23,11,Chansey Willis Jr. | Dhani Miller | Jamal Sumlin,0.4477,0.1471,-3.5963,0.7475
+170,232,Charleston Cougars,11,109.674,110.243,-0.569,2026-12-23,11,Tavari Johnson | Ben Bradford | Max Green,0.4359,0.1490,0.5107,0.7925
+171,2630,UT Martin Skyhawks,12,108.425,108.999,-0.574,2026-12-23,12,Sasha Savkov | Davi Remagen | Filip Petkovski,0.4062,0.1861,-0.0668,0.3363
+172,254,Utah Utes,13,105.422,106.104,-0.682,2026-12-23,13,Trey Campbell | Jackson Holcombe | Alec Anigbata,0.4438,0.0837,1.5369,0.6950
+173,2459,Northern Illinois Huskies,13,112.158,112.908,-0.750,2026-12-23,13,Max Weisbrod | David Douglas Jr. | Brayden Gross,0.4158,0.0000,1.6333,0.4640
+174,2729,William & Mary Tribe,11,109.942,110.798,-0.856,2026-12-23,11,Brian Carter Jr. | Gavin Ward | Josh Baldwin,0.3658,0.0012,0.0399,0.4975
+175,2320,Lamar Cardinals,11,108.497,109.360,-0.863,2026-12-23,11,Quante Berry | Caden Hinker | Jeremiah Jones,0.4082,0.0000,-1.8243,0.5200
+176,265,Washington State Cougars,14,106.379,107.326,-0.947,2026-12-23,14,Lazerek Houston | Jaylen Harrell | Ronnie Harrison,0.3907,0.0008,0.7290,0.6400
+177,2193,East Tennessee State Buccaneers,13,106.978,107.987,-1.009,2026-12-23,13,BJ Ward | Tyran Mason | Maki Johnson,0.4496,0.2392,-0.3653,0.7975
+178,2057,Belmont Bruins,12,104.170,105.283,-1.113,2026-12-23,12,Jack Smiley | Vincent Neugebauer | Jabez Jenkins,0.3902,0.3835,6.6168,0.8496
+179,2199,Eastern Michigan Eagles,11,102.699,103.843,-1.145,2026-12-23,11,Mohammad Habhab | Braelon Green | Jabri Fitzpatrick,0.4347,0.3492,-7.6406,0.6125
+180,189,Bowling Green Falcons,11,112.304,113.575,-1.271,2026-12-23,11,Makhi Leach | Josiah Shackelford | Zach Howell,0.4445,0.1907,-0.1648,0.7550
+181,2142,Colgate Raiders,11,104.458,105.882,-1.425,2026-12-23,11,Parker Jones | Josh Ahayere | Kingston McKoy,0.4505,0.5298,-3.2698,0.5313
+182,2247,Georgia State Panthers,13,108.656,110.302,-1.645,2026-12-23,13,Jacob Meyer | David Thomas | Jacolb Fredson-Cole,0.5032,0.0217,0.7828,0.9217
+183,163,Princeton Tigers,12,104.668,106.465,-1.797,2026-12-23,12,Jackson Hicke | Christopher Kirkpatrick | Jack Stanton,0.4375,0.9998,-5.0341,0.8083
+184,2226,Florida Atlantic Owls,11,110.384,112.204,-1.820,2026-12-23,11,Kanaan Carlyle | Felipe Quinones | Josh Harris,0.5041,0.1366,0.5009,0.5425
+185,339,Evansville Purple Aces,11,106.895,108.955,-2.060,2026-12-23,11,Bryce Quinet | Makuei Riek | Caden Symons,0.4665,0.3258,-2.7349,0.5812
+186,278,Fresno State Bulldogs,13,109.500,111.610,-2.110,2026-12-23,13,Ross Candelino | Roger Fabrega Urpina | Brian Amuneke,0.5032,0.0000,-4.5164,0.6867
+187,2097,Campbell Fighting Camels,13,111.230,113.429,-2.199,2026-12-23,13,Lance Waddles | Rashawn Inglemon | AJ Wright Jr.,0.4964,0.0000,-1.7645,0.3450
+188,2065,Bethune-Cookman Wildcats,12,104.798,106.997,-2.200,2026-12-23,12,Vuk Boskovic | Daniel Johnson | Mari Jordan,0.3904,0.2448,-6.7221,0.9083
+189,2655,Tulane Green Wave,13,107.224,109.488,-2.264,2026-12-23,13,Krystian Lewis | KJ Greene | TJ Nadeau,0.4653,0.2535,-12.3265,0.9378
+190,172,Cornell Big Red,10,107.109,109.427,-2.318,2026-12-23,10,Mateen Rafiq | Kaspar Sepp | Anthony Nimani,0.3470,0.4107,0.1113,0.6433
+191,526,Florida Gulf Coast Eagles,12,108.712,111.218,-2.507,2026-12-23,12,Chase Konieczny | Bryson Lucas | Turk Brown III,0.4412,0.1839,-4.7910,0.4706
+192,2463,Cal State Northridge Matadors,10,103.652,106.188,-2.536,2026-12-23,10,Brooklyn Hicks | Josiah Davis | Mikah Ballew,0.4324,0.1718,-10.4882,0.7925
+193,2351,Loyola Marymount Lions,14,104.080,106.621,-2.540,2026-12-23,14,Zion Sensley | Jasai Miles | Jevon Porter,0.4524,0.1980,6.0103,0.9056
+194,2393,Middle Tennessee Blue Raiders,11,106.100,108.650,-2.550,2026-12-23,11,Quintero Barnett | Jahvin Carter | Ofri Naveh,0.4491,0.2413,-2.3777,0.5775
+195,2210,Elon Phoenix,12,106.165,108.721,-2.556,2026-12-23,12,Josh Dalton | Randall Pettus II | Raúl Villar,0.4144,0.2788,-3.6144,0.8650
+196,198,Oral Roberts Golden Eagles,10,107.527,110.310,-2.782,2026-12-23,10,Boden Williams | Cal Furnish | Luke Gray,0.4637,0.5207,-4.5145,0.5225
+197,236,Chattanooga Mocs,11,108.679,111.522,-2.844,2026-12-23,11,Kobe McDowell-White | Matt Hampton | Lenny Anigbata,0.4771,0.2290,-0.1028,0.2419
+198,2084,Buffalo Bulls,11,104.755,108.061,-3.306,2026-12-23,11,Drew Steffe | J.J. Starling | Dylan Ducommun,0.4769,0.0336,-3.3700,0.8975
+199,44,American University Eagles,13,105.732,109.124,-3.393,2026-12-23,13,Madden Collins | Julen Iturbe | Matt Mayock,0.4396,0.8478,-6.8128,0.7950
+200,302,UC Davis Aggies,12,103.126,106.687,-3.560,2026-12-23,12,Jalen Stokes | Isaiah Chappell | Ylan Esso-Essis,0.3853,0.5298,-4.7811,0.9325
+201,5,UAB Blazers,13,108.285,112.201,-3.915,2026-12-23,13,Salim London | Jeremy Elyzee | Deuce Jones,0.4373,0.1935,-11.6111,0.8400
+202,357,Texas A&M-Corpus Christi Islanders,11,103.311,107.370,-4.060,2026-12-23,11,Daniel Michelini-Jackson | Dan Mukuna | Sebastian Robinson,0.3673,0.1370,-5.5959,0.5050
+203,2649,Toledo Rockets,12,103.682,107.810,-4.128,2026-12-23,12,Mynor Strong | Sean Jones | Jaylan Ouwinga,0.4902,0.3582,-0.0944,0.8317
+204,2466,Northwestern State Demons,11,102.446,106.673,-4.227,2026-12-23,11,Kai Simpson | Isaiah Vick | Antoine Almuttar,0.4337,0.2634,-3.1201,0.2383
+205,166,New Mexico State Aggies,10,101.347,105.701,-4.355,2026-12-23,10,Jae'Coby Osborne | Jermaine Washington | DJ Dudley,0.4267,0.2162,-5.6131,0.7275
+206,111,Northeastern Huskies,14,106.896,111.425,-4.529,2026-12-23,14,Rashad King | Dorian Grosber | Louis Bond,0.5083,0.3445,-6.2678,0.7650
+207,43,Yale Bulldogs,11,102.795,107.471,-4.676,2026-12-23,11,Trevor Mullin | Riley Fox | Jordan Brathwaite,0.4665,0.3534,7.4353,0.9175
+208,3084,Utah Valley Wolverines,10,102.071,106.821,-4.750,2026-12-23,10,Dominick Nelson | Jordy Barnes | Braden Housley,0.4114,0.3784,7.3320,0.8425
+209,70,Idaho Vandals,10,107.577,112.361,-4.784,2026-12-23,10,Kase Wynott | Miles Klapper | Kristian Gonzalez,0.4760,0.1324,-1.7117,0.6733
+210,55,Jacksonville State Gamecocks,12,107.708,112.537,-4.829,2026-12-23,12,Chris Lockett Jr. | Jordan Stiemke | Leon Horner,0.4780,0.0000,-5.8612,0.7822
+211,2464,Northern Arizona Lumberjacks,10,110.308,115.175,-4.867,2026-12-23,10,Chris Komin | Ryan Abelman | Lucas Toukam,0.5305,0.3831,-0.9677,0.6450
+212,2771,Merrimack Warriors,13,103.346,108.270,-4.924,2026-12-23,13,AJ Lesburt Jr. | Denver Anglin | Ayden Johnson,0.4764,0.3633,-2.0306,0.4133
+213,2382,Mercer Bears,13,104.606,109.759,-5.153,2026-12-23,13,Karon Boyd | Brady Shoulders | Quinton Perkins II,0.4335,0.2500,1.1960,0.5583
+214,140,Kansas City Roos,14,105.871,111.081,-5.209,2026-12-23,14,Jaylen Smith | Assane Diop | Lincoln Goodwin,0.4345,0.0000,-3.2125,0.6225
+215,2535,Samford Bulldogs,10,108.163,113.378,-5.216,2026-12-23,10,Cooper Noard | Cade Norris | Ty Davis,0.5000,0.3374,-5.9593,0.8600
+216,2511,Queens University Royals,15,109.985,115.580,-5.595,2026-12-23,15,Nasir Mann | Jordan Watford | Caleb Jones,0.4263,0.3996,-7.5055,0.7200
+217,2172,Denver Pioneers,13,105.486,111.114,-5.627,2026-12-23,13,Carson Johnson | Shaun Wysocki | Kam Martin,0.5031,0.2662,-7.7959,0.6050
+218,292,UT Rio Grande Valley Vaqueros,11,103.937,109.608,-5.671,2026-12-23,11,Jace Posey | Devon Pryor | Caden Bell,0.4472,0.0751,-3.2825,0.4850
+219,47,Howard Bison,14,98.832,104.536,-5.704,2026-12-23,14,Cedric Taylor III | Cam Gillus | James Brown,0.4561,0.6492,1.9450,0.7925
+220,159,Dartmouth Big Green,10,105.844,111.711,-5.867,2026-12-23,10,Cameron McNamee | Cam Hiatt | Landon Williams,0.3805,0.3077,-2.2322,0.7003
+221,2454,North Florida Ospreys,12,102.896,108.808,-5.912,2026-12-23,12,Kent Jackson | Ayuba Bryant Jr. | Mason Watkins,0.4050,0.4325,-8.6789,0.6250
+222,85,IU Indianapolis Jaguars,12,106.279,112.201,-5.922,2026-12-23,12,Kameron Tinsley | Billy Smith | Gus Etchison,0.3814,0.1310,-5.4742,0.4750
+223,2349,UMass Lowell River Hawks,13,102.056,107.987,-5.931,2026-12-23,13,Victor Okojie | Christian Jones | Jakai Newton,0.4700,0.1032,-9.3449,0.7267
+224,2501,Portland Pilots,13,101.001,106.982,-5.982,2026-12-23,13,Hunter Adam | Jaxon Olvera | Riley Parker,0.4636,0.2567,-8.8838,0.7550
+225,2005,Air Force Falcons,12,109.200,115.265,-6.065,2026-12-23,12,Caleb Walker | Kam Sanders | Grant Best,0.4548,0.9828,-16.4653,0.8250
+226,309,Louisiana Ragin' Cajuns,11,99.140,105.255,-6.115,2026-12-23,11,Jamyron Keller | De'Vion Lavergne | Trent Middleton Jr.,0.3862,0.2961,-10.9720,0.8450
+227,233,South Dakota Coyotes,13,105.017,111.298,-6.280,2026-12-23,13,Cade Kelderman | Vince Buzelis | Jahni Summers,0.4327,0.2153,-0.2634,0.8067
+228,2000,Abilene Christian Wildcats,10,106.891,113.191,-6.300,2026-12-23,10,Isaac Dye | Evan Boisdur | Yaniel Rivera,0.4361,0.2151,-3.8261,0.5800
+229,2717,Western Carolina Catamounts,9,104.575,110.937,-6.362,2026-12-23,9,Malachi Brown | Jaeden Roberts | Isaiah Manning,0.3817,0.1475,-6.7102,0.8175
+230,314,Iona Gaels,14,100.257,106.719,-6.462,2026-12-23,14,Kevon Vanderhorst | Keyshawn Mitchell | Aiden Disu,0.4030,0.2740,-0.4502,0.8120
+231,2678,VMI Keydets,10,101.652,108.228,-6.576,2026-12-23,10,TJ Johnson | Rickey Bradley Jr. | Trap Johnson,0.4546,0.4559,-7.1958,0.4683
+232,151,East Carolina Pirates,12,101.222,107.838,-6.617,2026-12-23,12,Cian Medley | Brycen Blaine | Trevor Best,0.4554,0.0639,-0.9361,0.8075
+233,2275,Hofstra Pride,12,103.480,110.101,-6.621,2026-12-23,12,Joshua DeCady | Justin Moore | Nick Jefferson,0.4474,0.1143,-4.0649,0.4725
+234,2344,Longwood Lancers,13,107.998,114.628,-6.631,2026-12-23,13,Jaylen Benard | Alphonzo Billups III | MJ Williams,0.4514,0.2611,-6.5525,0.8384
+235,2506,Presbyterian Blue Hose,12,106.050,112.710,-6.660,2026-12-23,12,Carl Parrish | Triston Wilson | Jaylen Peterson,0.4925,0.6998,-7.5442,0.8475
+236,2182,Drexel Dragons,13,101.877,108.690,-6.813,2026-12-23,13,Amaree Abram | Latief Lorenzano-White | LaDricus Pittman,0.4262,0.2208,0.3582,0.4450
+237,13,Cal Poly Mustangs,10,106.873,113.738,-6.864,2026-12-23,10,Hamad Mousa | Jess Esso Essis | Austin Goode,0.4176,0.8236,-0.6514,0.9227
+238,2515,Radford Highlanders,12,101.366,108.504,-7.138,2026-12-23,12,Mathieu Grujicic | Tristan Gross | Warren Keel Jr.,0.4140,0.0790,5.3364,0.8875
+239,27,UC Riverside Highlanders,10,98.975,106.393,-7.418,2026-12-23,10,Tony Duckett | Aidan Rice | Easton Reagan,0.3933,0.1780,3.1339,0.5250
+240,2739,Green Bay Phoenix,12,103.799,111.279,-7.481,2026-12-23,12,Marcus Hall | Ahmere Carson | Orlando Lovejoy,0.4392,0.3186,-6.4511,0.6150
+241,261,Vermont Catamounts,14,110.230,117.758,-7.528,2026-12-23,14,Will Davies | John Broom | Noah Barnett,0.4340,0.2785,-2.4913,0.8017
+242,2325,La Salle Explorers,12,105.666,113.330,-7.665,2026-12-23,12,Anthony Finkley | Kam Burton | Noah Collier,0.3620,0.3308,-6.0690,0.8100
+243,2653,Troy Trojans,12,106.438,114.130,-7.692,2026-12-23,12,Jacoi Hutchinson | Kerrington Kiel | Donovan Oday,0.4226,0.0863,-5.4964,0.8075
+244,324,Coastal Carolina Chanticleers,13,100.392,108.146,-7.755,2026-12-23,13,Trey Perry | Jaylen Cross | Tristan Thompson,0.4185,0.2055,-4.7004,0.8450
+245,2046,Austin Peay Governors,10,98.765,106.576,-7.811,2026-12-23,10,Zyree Collins | Cam Ryans | Felipe Minzer,0.4907,0.3005,-5.4828,0.4825
+246,250,UT Arlington Mavericks,10,105.545,113.430,-7.885,2026-12-23,10,Mier Panoam | Tristan Hankins | Noah Shelby,0.4957,0.0609,-2.5951,0.5987
+247,16,Sacramento State Hornets,9,99.296,107.277,-7.981,2026-12-23,9,Marcus Wilson | Larry Hughes II | Osiris Grady,0.4263,0.3327,-4.4783,0.8575
+248,2755,Grambling Tigers,11,102.723,110.814,-8.091,2026-12-23,11,Isaiah Howard | Dwayne Pierce | Brandon Hardy,0.4691,0.0439,-9.1692,0.5950
+249,2754,Youngstown State Penguins,11,101.632,109.744,-8.111,2026-12-23,11,Jaiden Haynes | Dom Aekins | Jeff Nwankwo,0.4464,0.0503,-6.2086,0.8150
+250,2217,Fairfield Stags,12,100.428,108.725,-8.297,2026-12-23,12,Jah Hatchett | Tony Williams | Declan Wucherpfennig,0.4129,0.4981,-4.7767,0.5983
+251,299,Long Beach State Beach,12,105.836,114.159,-8.323,2026-12-23,12,McCaden Adams | Jack Payne | Jaden Tengan,0.4423,0.0449,-3.2617,0.3825
+252,322,Lafayette Leopards,12,101.685,110.081,-8.396,2026-12-23,12,Cooper Kesler | Beckett Currie | Owen Kelly,0.4520,0.2467,-3.1800,0.3680
+253,2460,Northern Iowa Panthers,12,105.486,114.024,-8.539,2026-12-23,12,Carson Vis | Greyson Uelmen | Isaiah Johnson-Arigu,0.4350,0.0913,-1.7513,0.6925
+254,91,Bellarmine Knights,13,105.334,113.875,-8.541,2026-12-23,13,Tyler Doyle | Sam Donald | Kenyon Goodin,0.4915,0.4812,-6.3845,0.7417
+255,6,South Alabama Jaguars,13,105.610,114.207,-8.597,2026-12-23,13,Jalen Langsy | Stephen Williams | Peyton Law,0.4498,0.1127,-1.4217,0.2178
+256,3101,Utah Tech Trailblazers,11,105.663,114.392,-8.729,2026-12-23,11,Ethan Potter | Owen Mackay | Christian Gibson,0.4685,0.2093,-1.9086,0.4850
+257,2803,Bryant Bulldogs,13,99.881,108.680,-8.799,2026-12-23,13,Andre Pasha | Keegan Harvey | Onyx Nnani,0.4239,0.2703,-8.5115,0.5833
+258,108,Harvard Crimson,11,99.795,108.844,-9.049,2026-12-23,11,Robert Hinton | Thomas Batties II | Tey Barbour,0.4813,0.8331,-0.0605,0.7425
+259,2623,Missouri State Bears,8,97.443,106.619,-9.176,2026-12-23,8,Melakih Cunningham | Kevin Stubblefield Jr. | Andrej Acimovic,0.4106,0.2232,-1.3573,0.3075
+260,282,Indiana State Sycamores,12,101.475,110.653,-9.177,2026-12-23,12,Maguire Mitchell | Jackson Cooper | Karmani Gregory,0.4177,0.0000,-8.2037,0.6475
+261,2448,North Carolina A&T Aggies,10,102.218,111.515,-9.297,2026-12-23,10,Danny Delgardo III | Ponce James | Will Felton,0.4485,0.1330,-9.9058,0.3800
+262,2627,Tarleton State Texans,10,100.588,109.954,-9.366,2026-12-23,10,Leroy Kelly IV | Franck Emmou | TJ Cope,0.4451,0.1588,-3.6595,0.6894
+263,2127,Charleston Southern Buccaneers,12,100.731,110.290,-9.558,2026-12-23,12,Anthony Ruffolo | Jacob Taylor | Jackson Crawford,0.4525,0.1963,-2.9423,0.3750
+264,2031,Little Rock Trojans,12,107.024,116.627,-9.603,2026-12-23,12,Jah'Likai King | Aaron Clark | Bradyn Hubbard,0.4078,0.0198,-4.9788,0.7250
+265,28,UC San Diego Tritons,10,107.557,117.513,-9.955,2026-12-23,10,Leo Beath | Treysen Eaglestaff | Jake Holmes,0.3438,0.6359,3.5119,0.8725
+266,2329,Lehigh Mountain Hawks,11,100.738,110.706,-9.968,2026-12-23,11,Hank Alvey | Joshua Ingram | Chris Tshibola,0.3991,0.8069,-7.5161,0.7783
+267,2430,UNC Greensboro Spartans,11,104.123,114.163,-10.041,2026-12-23,11,Cameron Grant | Dionte Neal | Jon Mani,0.4404,0.0165,0.1042,0.5200
+268,2198,Eastern Kentucky Colonels,10,101.779,111.887,-10.108,2026-12-23,10,Damone King | Josh Lowe | Jackson Holt,0.3688,0.2780,-1.0023,0.5525
+269,2572,Southern Miss Golden Eagles,13,102.119,112.284,-10.165,2026-12-23,13,Jalyke Gaines-Wyatt | Anthony Igiede | Isaac Taveras,0.4142,0.1471,-2.3703,0.4025
+270,225,Brown Bears,12,98.791,109.002,-10.210,2026-12-23,12,Jeremiah Jenkins | N'famara Dabo | Brady Loughlin,0.4367,0.8733,-6.7525,0.6250
+271,270,Milwaukee Panthers,13,103.258,113.472,-10.214,2026-12-23,13,Amare Hereford | Danilo Jovanovich | Tre Norman,0.4433,0.2873,2.3663,0.5058
+272,2449,North Dakota State Bison,15,109.637,119.949,-10.312,2026-12-23,15,Max Iversen | Riley Massey | Melvin Bell Jr.,0.4215,0.2268,-2.4363,0.6062
+273,2565,SIU Edwardsville Cougars,11,95.827,106.220,-10.393,2026-12-23,11,Gianni Cobb | Jordan Pickett | Brennan Miller,0.4058,0.3446,-9.9494,0.5283
+274,2437,Omaha Mavericks,12,99.250,109.749,-10.499,2026-12-23,12,Jonny Jordan Jr. | Deke Thompson | Cahmai Crosby,0.4124,0.2005,-3.8360,0.6033
+275,294,Jacksonville Dolphins,11,103.959,114.527,-10.568,2026-12-23,11,Jamie Phillips Jr. | Caleb Williams | Hayden Wood,0.4157,0.2626,-7.3331,0.7706
+276,149,Montana Grizzlies,10,98.304,108.895,-10.591,2026-12-23,10,Jordan Clark | Tyler Thompson | Jalen Brown,0.3945,0.3280,-3.0769,0.3075
+277,331,Eastern Washington Eagles,11,99.309,109.937,-10.628,2026-12-23,11,Jamil Miller | Emmett Marquardt | Alton Hamilton IV,0.4038,0.2640,0.9437,0.5714
+278,2405,Monmouth Hawks,14,95.156,105.802,-10.646,2026-12-23,14,Jack Collins | Stefanos Spartalis | Ashton Walker,0.4336,0.2986,-6.4928,0.9300
+279,2636,UTSA Roadrunners,11,103.034,113.785,-10.750,2026-12-23,11,KJ Tenner | JJ Kelly | Isaiah Watts,0.4032,0.1320,-7.8829,0.8050
+280,2117,Central Michigan Chippewas,11,103.146,114.033,-10.887,2026-12-23,11,Phat Phat Brooks | Keenan Garner | Jaxson Whitaker,0.4445,0.4041,-2.8509,0.5500
+281,290,Georgia Southern Eagles,14,100.827,111.785,-10.958,2026-12-23,14,Truman Claytor IV | Dallas Gardner | Eltramon Smith,0.4375,0.1235,-3.7014,0.5237
+282,2453,North Alabama Lions,10,103.162,114.295,-11.134,2026-12-23,10,Mike Evbagharu | Drey Carter | Caden Harris,0.3850,0.1361,-6.4805,0.5575
+283,2050,Ball State Cardinals,10,98.151,109.668,-11.517,2026-12-23,10,Trey Lewis | Sean Blake | Mason Jones,0.4434,0.1691,-7.5917,0.8925
+284,88,Southern Indiana Screaming Eagles,11,98.283,110.129,-11.846,2026-12-23,11,Kaden Brown | Josh Smith | Afan Trnka,0.3522,0.1469,-7.4063,0.7853
+285,2747,Wofford Terriers,11,105.541,117.391,-11.849,2026-12-23,11,Chace Watley | Cam Lowe | Jacob Daniels,0.4294,0.3233,-5.4396,0.3700
+286,284,Stonehill Skyhawks,11,97.123,109.060,-11.937,2026-12-23,11,Devon Arlington | Trenton Ruth | Eli Greenberg,0.3847,0.0957,-9.9631,0.8450
+287,161,Fairleigh Dickinson Knights,12,100.789,112.934,-12.145,2026-12-23,12,Travis Torain | JR Jacobs | David Jevtic,0.4499,0.2474,-5.9721,0.6583
+288,2458,Northern Colorado Bears,10,101.460,113.632,-12.173,2026-12-23,10,Langston Reynolds | Andrew Crawford | Hunter Caldwell,0.4170,0.2389,-2.4539,0.7050
+289,2413,Morehead State Eagles,12,103.576,115.754,-12.178,2026-12-23,12,Chase Dawson | Clayton Parker | Vince Dawson III,0.4512,0.3877,-4.0099,0.4033
+290,2083,Bucknell Bison,13,99.387,111.674,-12.287,2026-12-23,13,Aleksander Pachucki | Luca Soroa Schaller | Rocco Lamuno,0.4702,0.3473,-12.8302,0.6825
+291,2363,Manhattan Jaspers,13,100.815,113.107,-12.292,2026-12-23,13,Josiah Sabino | Quron Elliott | Ben Pearce,0.4069,0.0708,-4.4589,0.5717
+292,71,Bradley Braves,11,95.526,107.841,-12.315,2026-12-23,11,Trevon Payton | Max Gaspa | Ben Thornbrue,0.3909,0.1300,-0.6855,0.4750
+293,288,Lipscomb Bisons,14,103.969,116.367,-12.398,2026-12-23,14,Mateo Esmeraldo | Titas Sargiunas | Takai Simpkins,0.4435,0.4279,4.5197,0.6250
+294,2368,Marist Red Foxes,11,92.962,105.371,-12.409,2026-12-23,11,Jadin Collins-Roberts | Jack Graham | Dywane Chess,0.4850,0.2694,-2.5189,0.5733
+295,112358,Long Island University Sharks,14,97.057,109.771,-12.714,2026-12-23,14,Daquan Davis | Jahki Howard | Justin Johnson,0.3403,0.0120,-3.8570,0.4933
+296,2837,East Texas A&M Lions,12,102.639,115.398,-12.759,2026-12-23,12,Mohamed Diakite | Alonzo Dodd | Bo Aldridge,0.4268,0.0680,2.2682,0.2025
+297,160,New Hampshire Wildcats,14,93.004,105.810,-12.806,2026-12-23,14,Tyler Bike | Ryan Zan | Josiah Coleman,0.4216,0.4356,-8.7157,0.8512
+298,2169,Delaware State Hornets,11,98.390,111.470,-13.080,2026-12-23,11,Joshua Obiora | Anthony Parker | Nasir Muhammad,0.4356,0.3193,-11.2669,0.3375
+299,155,North Dakota Fighting Hawks,14,101.427,114.583,-13.156,2026-12-23,14,Samuel Hincapie | Carter Evanson | Luke Winkel,0.3477,0.2028,-2.5985,0.3675
+300,94,Northern Kentucky Norse,12,99.085,112.272,-13.187,2026-12-23,12,Eric Acker | B.J. Davis-Ray | Noah Pagotto,0.4673,0.2432,-2.5499,0.7267
+301,2856,California Baptist Lancers,12,101.810,115.172,-13.362,2026-12-23,12,Terry Coner Jr. | Jordan Muller | Justas Stonkus,0.4305,0.1350,-2.0577,0.4225
+302,2330,Le Moyne Dolphins,13,97.837,111.375,-13.538,2026-12-23,13,Trevor Roe | Ty Francis | Khalil Williams,0.4106,0.0337,-10.9619,0.7150
+303,2545,SE Louisiana Lions,15,100.527,114.092,-13.565,2026-12-23,15,Tyler Rolison | Yanis Ndjonga | Jackson Furman,0.3897,0.0266,-9.8284,0.8733
+304,2737,Winthrop Eagles,12,106.488,120.199,-13.711,2026-12-23,12,Keshawn Fisher | Spence Sims | Anthony Smith III,0.4258,0.1009,-15.4123,0.7700
+305,304,Idaho State Bengals,11,100.593,114.486,-13.894,2026-12-23,11,MaCarhy Morris | Malachi Johnson | Eli Garner,0.4264,0.0314,-0.7955,0.1250
+306,2066,Binghamton Bearcats,12,99.889,113.832,-13.943,2026-12-23,12,Jeremiah Quigley | Demetrius Lilley | Dylan Godfrey,0.4354,0.3645,-13.5870,0.8767
+307,2546,Southeast Missouri State Redhawks,11,102.413,116.463,-14.050,2026-12-23,11,Fontaine Williams Jr. | Marqueas Bell | Darrion Sutton,0.3836,0.2451,-1.7553,0.4500
+308,2427,UNC Asheville Bulldogs,13,99.900,114.081,-14.181,2026-12-23,13,Myles Mayfield | Daniel Thomas | Ja'Corey Lipkins,0.4062,0.2628,-2.8378,0.5583
+309,2698,West Georgia Wolves,11,99.471,113.981,-14.510,2026-12-23,11,Chas Lewless | Justin Redmond | Kenneth Chime,0.4464,0.1848,-12.5284,0.8225
+310,349,Army Black Knights,12,98.272,112.949,-14.677,2026-12-23,12,Ryan Curry | Jacen Holloway | Dillon Watt,0.4458,0.5631,-15.1236,0.8337
+311,2529,Sacred Heart Pioneers,13,105.770,120.514,-14.744,2026-12-23,13,Griffin Barrouk | Kedrick Curtis | Jaylen Robinson,0.4317,0.1589,-3.6180,0.5216
+312,2815,Lindenwood Lions,10,94.774,109.593,-14.819,2026-12-23,10,Xavier Spencer | Shamiere Green | Marsai Mason,0.3996,0.0000,-4.9562,0.4700
+313,253,Southern Utah Thunderbirds,11,99.829,114.780,-14.951,2026-12-23,11,Jaiden Feroah | Rashaad Davis | Cale Barclay,0.3973,0.2381,-4.0455,0.3350
+314,2385,Mercyhurst Lakers,13,96.749,111.715,-14.965,2026-12-23,13,Jake Lemelman | Geoff Sprouse | Deraje Agbaosi,0.4580,0.2153,-5.9640,0.5683
+315,2710,Western Illinois Leathernecks,12,95.884,110.880,-14.997,2026-12-23,12,Makai Kvamme | Jack Riley | Shay Stephens,0.4072,0.1730,-9.2710,0.2632
+316,56,Stetson Hatters,11,103.911,119.020,-15.109,2026-12-23,11,Magnus Entenmann | Thiago Sucatzky | Alex Doyle,0.4148,0.3993,-9.0651,0.8133
+317,2433,UL Monroe Warhawks,11,99.448,114.629,-15.181,2026-12-23,11,Dayjaun Anderson | Phillip Tillman | Lance Carr,0.4263,0.0012,2.6514,0.5225
+318,2443,LSU New Orleans Privateers,11,99.802,115.028,-15.226,2026-12-23,11,Kahlil Singleton | Kedrick Osby | Cham Okey,0.4333,0.1897,-4.0849,0.4475
+319,2612,Saint Peter's Peacocks,11,93.267,108.714,-15.447,2026-12-23,11,Bryce Eaton | Xavier Thomas | Trey Patterson,0.4312,0.2660,-2.1398,0.6311
+320,2569,South Carolina State Bulldogs,13,92.862,108.348,-15.486,2026-12-23,13,DeShaun Jackson Jr. | Noah Treadwell | Mitchell Taylor,0.3248,0.2963,-9.7151,0.4225
+321,2643,The Citadel Bulldogs,11,98.533,114.058,-15.525,2026-12-23,11,Aaron Ekwere | Tyler Mrus | Joe Hurlburt,0.4605,0.1259,-6.1363,0.7425
+322,311,Maine Black Bears,14,95.340,110.965,-15.625,2026-12-23,14,DeAndre Williams | Hudson Franz | Ace Flagg,0.4137,0.2706,-11.5275,0.7567
+323,2681,Wagner Seahawks,11,93.451,109.122,-15.671,2026-12-23,11,Taj Bryant | Cam Estevez | Kareem Watson,0.3910,0.0000,-9.8772,0.7667
+324,315,Niagara Purple Eagles,12,98.795,114.497,-15.701,2026-12-23,12,Logan Woods | Bastien Rieber | Samuele Miccoli,0.4725,0.1044,-0.5008,0.5750
+325,2692,Weber State Wildcats,12,101.897,117.604,-15.707,2026-12-23,12,Dylan Warlick | Augustine Ekwe | Gavin Lowe,0.4305,0.0844,-1.3405,0.3375
+326,2010,Alabama A&M Bulldogs,10,98.760,114.538,-15.779,2026-12-23,10,James Graham III | Stephaun Walker | Sami Pissis,0.4443,0.3886,-5.8828,0.4030
+327,2697,West Florida Argonauts,12,101.391,117.387,-15.996,2026-12-23,12,Isaiah Alexander | DJ Shine | Alex Godley Jr.,0.4074,0.0000,-4.0326,0.1625
+328,2447,Nicholls Colonels,12,94.488,110.679,-16.191,2026-12-23,12,AJ Dent | Doyel Cockrill III | Sheridan Sharp,0.4163,0.1033,-6.8310,0.7550
+329,2514,Quinnipiac Bobcats,12,98.578,114.778,-16.200,2026-12-23,12,Lucas Sekasi | Keith McKnight | Tayeshawn Cunningham-Pemberton,0.4567,0.2542,-3.1302,0.4850
+330,2640,Texas Southern Tigers,12,96.767,113.038,-16.270,2026-12-23,12,Karris Bilal | Ben Vungo | Jason Kimbrough,0.4639,0.2056,-3.6824,0.7025
+331,2870,Purdue Fort Wayne Mastodons,11,98.892,115.371,-16.479,2026-12-23,11,DeAndre Craig Jr. | EJ Mosley | Anthony Isaac Jr.,0.4236,0.2722,-5.5641,0.5900
+332,2916,Incarnate Word Cardinals,13,93.738,110.498,-16.760,2026-12-23,13,Ismail Habib | Brandon McCreesh | Godswill Erheriene,0.4552,0.0005,-9.3292,0.7083
+333,2241,Gardner-Webb Runnin' Bulldogs,11,98.177,115.017,-16.840,2026-12-23,11,Seth Brown | Sam Nosakhare | Mikhail Pocknett,0.3841,0.3282,-5.2095,0.6225
+334,2261,Hampton Pirates,11,94.047,110.923,-16.876,2026-12-23,11,Seth Hubbard | Max Frazier | Etienne Strothers,0.4409,0.1468,-14.8716,0.7600
+335,2473,Oakland Golden Grizzlies,14,104.555,121.465,-16.910,2026-12-23,14,Chris Fields Jr. | Nassim Mashhour | Ryder Bradley,0.4510,0.0942,-1.1101,0.6500
+336,2908,South Carolina Upstate Spartans,13,95.913,112.827,-16.914,2026-12-23,13,Ries Naugle | Derek Edmond | Amont'e Allen-Johnson,0.4179,0.0632,-1.4411,0.3225
+337,2115,Central Connecticut Blue Devils,11,93.817,111.183,-17.367,2026-12-23,11,Raphel Laurent | Jhace Johnson | James Jones,0.3901,0.3486,-4.6975,0.5696
+338,2130,Chicago State Cougars,15,96.828,114.350,-17.522,2026-12-23,15,Will Lovings-Watts | Malek Robinson | Mike Price,0.3493,0.0766,-8.4866,0.5200
+339,2504,Prairie View A&M Panthers,9,97.366,114.969,-17.604,2026-12-23,9,Elijah Mitchell | Michael Eley | Davian Williams,0.4330,0.0445,-5.1085,0.6383
+340,2441,New Haven Chargers,11,92.372,110.138,-17.766,2026-12-23,11,Teshaun Steele | Zoumana Traore | Tristan Burth,0.4539,0.2238,-10.1203,0.5475
+341,2400,Mississippi Valley State Delta Devils,12,95.417,113.394,-17.977,2026-12-23,12,Tymias Williams | Caleb Cameron | Gabriel Martinez,0.4612,0.0507,-1.0567,0.0917
+342,2378,UMBC Retrievers,13,91.306,109.328,-18.021,2026-12-23,13,Aidan Able | Riley Jacobs | Flash Burton,0.3958,0.0765,-3.8392,0.4275
+343,2582,Southern Jaguars,11,99.719,117.755,-18.036,2026-12-23,11,Daniel Dormu | Justin Page | Cam Amboree,0.3145,0.1192,-11.2101,0.6550
+344,399,UAlbany Great Danes,14,95.368,113.457,-18.089,2026-12-23,14,Ollie Engen | Tyler Jones | U-Mier Graham,0.4525,0.2003,-1.6574,0.3150
+345,325,Cleveland State Vikings,10,98.818,116.974,-18.156,2026-12-23,10,Curtis Stinson Jr. | Rayvon Griffith | Dre Jones,0.3686,0.0000,1.4779,0.6450
+346,2523,Robert Morris Colonials,13,93.597,112.125,-18.528,2026-12-23,13,Darius Livingston | Ta'Zir Smith | Jalik Dunkley,0.3970,0.2405,0.6849,0.9500
+347,107,Holy Cross Crusaders,12,93.106,111.636,-18.529,2026-12-23,12,Aidan Richard | Tristen Wilson | Jaelon Germany,0.4322,0.3905,-7.4316,0.4675
+348,2426,Navy Midshipmen,12,94.579,113.244,-18.665,2026-12-23,12,Jinwoo Kim | Jordan Pennick | David Burnett,0.4650,0.4011,3.9707,0.6500
+349,2296,Jackson State Tigers,13,92.972,111.707,-18.735,2026-12-23,13,Dorian McMillian | Mike Williams | Daeshun Ruffin,0.3985,0.6180,-18.0855,0.7150
+350,2154,Coppin State Eagles,14,91.752,110.618,-18.866,2026-12-23,14,Brendan Johnson | Camaren Sparrow | Tafara Gapare,0.4466,0.5183,-14.6342,0.9050
+351,2450,Norfolk State Spartans,13,97.394,117.360,-19.966,2026-12-23,13,Jordan Skyers | Bahsil Laster | Chris Walker,0.4450,0.0666,-0.8774,0.3700
+352,2352,Loyola Maryland Greyhounds,11,92.677,113.001,-20.324,2026-12-23,11,Carter Berg-McLean | Leo Ricketts | Sebastien Emenalo,0.4220,0.3133,-4.5167,0.6550
+353,2885,NJIT Highlanders,15,91.529,111.933,-20.404,2026-12-23,15,David Bolden | Victor Vanderstraeten | Mario Tatum Jr.,0.4496,0.3787,-17.0501,0.7950
+354,2428,North Carolina Central Eagles,12,94.327,114.856,-20.528,2026-12-23,12,Cristian Sanon | Tyler Mason | Trey Brown,0.4074,0.0292,-10.3691,0.4306
+355,2197,Eastern Illinois Panthers,12,97.638,118.885,-21.247,2026-12-23,12,Gavin Welch | Jalen Calloway | Jayden Wright,0.3846,0.0925,-5.2642,0.2600
+356,2011,Alabama State Hornets,11,95.015,116.365,-21.350,2026-12-23,11,Mike James | Paul McMillan IV | Trey Miller,0.3818,0.0477,-8.7820,0.3575
+357,116,Mount St. Mary's Mountaineers,12,92.524,114.422,-21.898,2026-12-23,12,Redd Thompson Jr. | Abdou Khadre Kebe | Wilguens Junior Exacte,0.4758,0.3214,-3.2475,0.7900
+358,2174,Detroit Mercy Titans,10,95.532,118.035,-22.502,2026-12-23,10,Tyler Spratt | Lance Stone | Ayden Carter,0.3887,0.3832,-6.9482,0.6325
+359,2415,Morgan State Bears,12,92.466,115.934,-23.468,2026-12-23,12,Trent Edwards | Alfred Worrell Jr. | Keith Richard,0.4470,0.2282,-5.8781,0.5850
+360,2520,Rider Broncs,12,95.919,119.994,-24.076,2026-12-23,12,Bryce Baker | Khalil Farmer | Mark Butler,0.4309,0.0000,-7.4141,0.7250
+361,2099,Canisius Golden Griffins,13,92.686,118.033,-25.346,2026-12-23,13,Michael Wilson Jr. | Clinton Efinda | Preist Ryan,0.4927,0.0018,-10.1008,0.6075
+362,2379,Maryland Eastern Shore Hawks,15,85.760,114.806,-29.046,2026-12-23,15,Bobby Gardner | Isaiah Griffin | Saadiq Moore,0.3842,0.0682,-0.6829,0.2230
+363,2016,Alcorn State Braves,13,91.423,122.533,-31.111,2026-12-23,13,Trey Thomas | Calvin Sirmans III | Ma'Kye Taylor,0.3506,0.0000,-1.1604,0.4300
+364,50,Florida A&M Rattlers,12,86.906,119.263,-32.356,2026-12-23,12,Jaden Kempson | Daisean Williford | Ben Ndour,0.3979,0.2805,-7.1727,0.6800
+365,2029,Arkansas-Pine Bluff Golden Lions,12,85.034,125.265,-40.231,2026-12-23,12,Jalen Tatum | Creed Williamson | Jai'chaunn Hayes,0.4056,0.0199,-4.4266,0.6075
